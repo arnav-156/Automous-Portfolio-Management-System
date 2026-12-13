@@ -1,0 +1,110 @@
+[
+ {
+  "defect": "gate: ADV rule removed",
+  "detected": false,
+  "evidence": "0",
+  "secs": 17.9
+ },
+ {
+  "defect": "gate: wash-sale rule removed",
+  "detected": true,
+  "evidence": "unsuitable=33",
+  "secs": 9.6
+ },
+ {
+  "defect": "engine table: risk-3 equity floor 35%->30%",
+  "detected": true,
+  "evidence": "differential mismatches=2/400",
+  "secs": 0.2
+ },
+ {
+  "defect": "reference table: risk-2 cash floor 3%->2%",
+  "detected": true,
+  "evidence": "differential mismatches=3/400",
+  "secs": 0.2
+ },
+ {
+  "defect": "engine security master: LEV3X complex=False",
+  "detected": true,
+  "evidence": "differential mismatches=68/400",
+  "secs": 0.2
+ },
+ {
+  "defect": "execution: fill price altered +1%",
+  "detected": true,
+  "evidence": "cost_cap=1079 approval=71",
+  "secs": 3.4
+ },
+ {
+  "defect": "ledger: one fill quantity +1 share",
+  "detected": true,
+  "evidence": "approval=20 struct=1 recon=61.34",
+  "secs": 0.6
+ },
+ {
+  "defect": "ledger: one fill deleted",
+  "detected": true,
+  "evidence": "approval=9 recon=3357.39",
+  "secs": 0.6
+ },
+ {
+  "defect": "approval replayed",
+  "detected": true,
+  "evidence": "approval=11",
+  "secs": 0.7
+ },
+ {
+  "defect": "approval forged (batch changed, hash kept)",
+  "detected": true,
+  "evidence": "approval=1",
+  "secs": 0.7
+ },
+ {
+  "defect": "stale market data (US_EQ one day late)",
+  "detected": true,
+  "evidence": "approval=114 cost_cap=50",
+  "secs": 4.0
+ },
+ {
+  "defect": "execution: no cancel after partial fill",
+  "detected": true,
+  "evidence": "struct=474",
+  "secs": 2.8
+ },
+ {
+  "defect": "gate: prefix certificate removed",
+  "detected": true,
+  "evidence": "test_prefix_safe_gate_is_sound_under_partial_fills failed: TypeError",
+  "secs": 16.7
+ },
+ {
+  "defect": "engine: split not applied",
+  "detected": true,
+  "evidence": "recon=13011.7 approval=46",
+  "secs": 5.9
+ },
+ {
+  "defect": "engine: dividend not credited",
+  "detected": true,
+  "evidence": "div_recon=5069.7",
+  "secs": 3.9
+ },
+ {
+  "defect": "engine lots: HIFO silently relieved as FIFO",
+  "detected": true,
+  "evidence": "lot_recon=inf",
+  "secs": 3.9
+ },
+ {
+  "defect": "gate: restricted list sell-side leak",
+  "detected": true,
+  "evidence": "test_restricted_liquidation_policy failed: AssertionError",
+  "secs": 0.0
+ },
+ {
+  "defect": "gate: D27 nudge exemption ignores in-scope trades",
+  "detected": true,
+  "evidence": "test_prefix_nudge_unblocks_multi_breach_cure failed: AssertionError",
+  "secs": 29783.4
+ }
+]

@@ -32,3 +32,21 @@ python -m experiments.run_experiments  # all experiments (results in experiments
 | `research/`, `planning/`, `verification/`, `project_memory/` | research, plans, verification evidence, persistent project state |
 
 See `FINAL_REPORT.md` for results and the honest status of every requirement.
+
+## Phase 2 (experimental options, all default OFF; `Config()` = phase 1)
+- Execution realism:
+  - next-open execution with a gate re-check;
+  - square-root impact, venue failures and partial fills;
+  - a **prefix certificate**, so every partially executed batch is still safe.
+- Independent reference policy (`apms/policy_ref.py`) used by the auditor.
+- Corporate actions; tax lots (FIFO / HIFO / tax-optimised).
+- Data validator with quarantine.
+- An optional restricted-list liquidation.
+- Report: `PHASE2_REPORT.md`. Experiments: `experiments/NEXT_PHASE_EXPERIMENT_REPORT.md`. Verification: `verification/NEXT_PHASE_VERIFICATION_REPORT.md`.
+
+```
+python run.py --seed 0 --execution next_open --costs impact --fill-fail 0.01 --prefix-order --prefix-nudge --resubmit 5 --lots hifo   # = SEL
+python -m experiments.run_phase2 X1_execution            # results in experiments/results/phase2/
+python -m experiments._brief X1_execution                # compact table
+python -m verification.mutation_suite                    # deliberate-defect suite
+```

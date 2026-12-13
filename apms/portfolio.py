@@ -3,7 +3,7 @@ import numpy as np
 from scipy.optimize import minimize
 
 from . import universe as U
-from .compliance import ADV, SLIP, TOL, hard_labels, measures, tradeable
+from .compliance import SLIP, TOL, hard_labels, measures, tradeable
 
 GAMMA = {1: 12.0, 2: 8.0, 3: 5.0, 4: 3.0, 5: 2.0}   # risk aversion by risk tolerance
 MIN_TRADE = 250.0   # naive PM only
@@ -57,7 +57,7 @@ class AwarePM:
         below_floor = m.group_masks @ x0 < m.group_lo - 1e-12
         wash &= ~m.group_masks[below_floor].any(axis=0)  # D9: floors outrank the wash-sale preference
         A = np.vstack([m.group_masks.astype(float), np.ones(U.N)])
-        adv_w = U.ADV_FRAC * ADV / (1 + SLIP) / T * 0.99      # max one-day trade, in weight units
+        adv_w = U.ADV_FRAC * ctx.adv_() / (1 + SLIP) / T * 0.99      # max one-day trade, in weight units
         for buf, use_vol, liq in ((self.buf, True, True), (self.buf, False, True), (0.0, False, True),
                                   (0.0, False, False)):
             hi = np.where(trade, np.maximum(m.max_w - buf, 0.0), x0)
@@ -88,7 +88,7 @@ class AwarePM:
             exit_all = x[i] <= 1e-9 and acct.shares[i] > 0
             q = -acct.shares[i] if exit_all else np.round(d / p[i])
             q = max(q, -acct.shares[i])
-            cap = np.floor(U.ADV_FRAC * ADV[i] / (p[i] * (1 + SLIP[i])))
+            cap = np.floor(U.ADV_FRAC * ctx.adv_()[i] / (p[i] * (1 + SLIP[i])))
             q = float(np.clip(q, -cap, cap))
             if q != 0:
                 out.append((int(i), int(q)))
@@ -152,12 +152,15 @@ class RemediationAgent:
     """
     name = "remediation"
 
-    def __init__(self, buf=0.005, max_steps=60):
+    def __init__(self, buf=0.005, max_steps=60, fund_floor_buys=False):
         self.buf, self.max_steps = buf, max_steps
+        self.fund_floor_buys = fund_floor_buys   # F23: pair a floor buy with a de-risking sale when vol > budget
 
-    def propose(self, acct, ctx, mu=None, pending_out=0.0, rng=None):
+    def propose(self, acct, ctx, mu=None, pending_out=0.0, rng=None, sell_ok=None):
+        """sell_ok: instruments that may be sold (default: tradeable; wider under restricted liquidation)."""
         m, p = acct.mandate, ctx.prices
         trade = tradeable(acct, ctx)
+        sell = trade if sell_ok is None else sell_ok
         wash = m.taxable & (ctx.day - acct.last_loss_sale <= U.WASH_DAYS)
         can_buy = trade & m.allowed
         labels = hard_labels(m)
@@ -166,7 +169,7 @@ class RemediationAgent:
         for _ in range(self.max_steps):
             sh = acct.shares + dq
             cash = acct.cash - pending_out - dq @ p - np.abs(dq) @ (p * SLIP)
-            h, _ = measures(sh * p, cash, m, ctx.cov)
+            h, r = measures(sh * p, cash, m, ctx.cov)
             if h.sum() <= TOL or not np.isfinite(h).all():
                 break
             T = sh @ p + cash
@@ -177,14 +180,14 @@ class RemediationAgent:
             need = h[j] + self.buf
             if kind == "position_cap" or (kind == "max"):
                 members = [U.IDX[name]] if kind == "position_cap" else list(np.flatnonzero(m.group_masks[m.group_names.index(name)]))
-                cand = [i for i in members if trade[i] and sh[i] > 0]
+                cand = [i for i in members if sell[i] and sh[i] > 0]
                 if not cand:
                     break
                 i = max(cand, key=lambda k: sh[k] * p[k])
                 dq[i] -= min(sh[i], np.ceil(need * T / p[i]))
             elif kind == "min":
                 g = m.group_names.index(name)
-                adv_left = np.floor(U.ADV_FRAC * ADV / (p * (1 + SLIP))) - np.abs(dq)
+                adv_left = np.floor(U.ADV_FRAC * ctx.adv_() / (p * (1 + SLIP))) - np.abs(dq)
                 def room(k):   # headroom under the position cap and every max-group containing k
                     gs = np.flatnonzero(m.group_masks[:, k])
                     return min([m.max_w[k] - w[k]] + [m.group_hi[x] - gw[x] for x in gs]) - self.buf
@@ -197,6 +200,19 @@ class RemediationAgent:
                                              SLIP[k], -room(k)))
                 amt = min(need, room(i))
                 dq[i] += min(np.ceil(amt * T / p[i]), adv_left[i])
+                if self.fund_floor_buys and r > TOL:
+                    # buying with cash raises vol; when vol is over budget the buy alone is rejected, and under the
+                    # prefix certificate no order of a within-group swap is safe. Fund it by first selling the same
+                    # notional of the riskiest held instrument outside the group (sells-first prefix lowers vol and
+                    # only nudges the floor up).
+                    lo_room = gw[:G] - m.group_lo
+                    fund = [k for k in np.flatnonzero(sell & (sh > 0)) if not m.group_masks[g, k] and dq[k] <= 0
+                            and all(lo_room[x] > amt + self.buf for x in np.flatnonzero(m.group_masks[:, k]))]
+                    mrc = ctx.cov @ w                      # marginal risk contribution: the sale must cut more vol
+                    fund = [k for k in fund if mrc[k] > mrc[i]]  # than the buy adds, or the pair cannot help
+                    if fund:
+                        f = max(fund, key=lambda k: mrc[k])
+                        dq[f] -= min(sh[f], np.ceil(amt * T / p[f]))
             else:   # cash_min / cash_negative: sell the largest position in a group with room above its floor
                 room = gw[:G] - m.group_lo
                 cand = [i for i in np.flatnonzero(trade & (sh > 0))

@@ -1,0 +1,6203 @@
+{
+ "env": {
+  "python": "3.13.5",
+  "numpy": "2.3.4",
+  "scipy": "1.16.3",
+  "sklearn": "1.7.2",
+  "platform": "Windows-11-10.0.26300-SP0"
+ },
+ "runs": [
+  {
+   "sharpe_median": 0.1277212231516388,
+   "bench_sharpe_median": 0.1349149688905689,
+   "sharpe_gap_median": -0.020241515276802277,
+   "ann_return_median": 0.03847140702939755,
+   "bench_ann_return_median": 0.038183591869878075,
+   "ann_vol_median": 0.07379606706833518,
+   "max_drawdown_median": 0.07316304804674406,
+   "bench_max_drawdown_median": 0.07335718448518369,
+   "turnover_median": 0.4450493522251203,
+   "turnover_max": 0.7797141409640174,
+   "cost_bps_median": 2.975028933706603,
+   "vol_within_cap_frac": 1.0,
+   "tracking_error_median": 0.0067935890041132835,
+   "cvar95_daily_median": 0.01141333726039851,
+   "buyhold_sharpe_median": 0.11657672979297826,
+   "one_over_n_sharpe_median": 0.18680445261517006,
+   "withdrawal_shortfalls": 0,
+   "proposals": 1572,
+   "approved_first": 1342,
+   "repaired": 229,
+   "remediated": 69,
+   "no_trade": 1,
+   "pm_fail": 0,
+   "triggers": 1581,
+   "open_unresolved": 0.0,
+   "resubmitted": 176,
+   "gate_checks": 3596,
+   "gate_rejections": 1034,
+   "runtime_s": 326.51192349998746,
+   "exec_orders": 20463,
+   "exec_partial": 126,
+   "exec_unfilled": 50,
+   "exec_cancelled": 1274,
+   "exec_limit_capped": 0,
+   "exec_venue_fail": 176,
+   "realized_st_bp_median": -44.85645652499485,
+   "realized_lt_bp_median": 8.982489430221998,
+   "est_tax_bp_median": 4.0139237780359736,
+   "wash_sales": 1258,
+   "disallowed_bp_median": 19.925516035216244,
+   "active_breaches": 0,
+   "unsuitable_trades": 0,
+   "passive_open_nonexempt": 0,
+   "passive_open_exempt": 0,
+   "unresolved_after_window": 0,
+   "eod_awaiting_nonexempt": 211,
+   "eod_awaiting_exempt": 76,
+   "nonexempt_episode_max_days": 2,
+   "exempt_episodes": 1,
+   "exempt_episode_max_days": 76,
+   "exempt_reasons": {
+    "firm restricted list": 1
+   },
+   "risk_budget_active": 0,
+   "prefix_nudge_exempt": 8,
+   "prefix_nudge_max_increase": 5.8905810436438166e-05,
+   "risk_budget_exceed_days": 15,
+   "overdrafts": 0,
+   "approval_discrepancies": 0,
+   "fill_structure_violations": 0,
+   "cost_cap_violations": 0,
+   "reconciliation_max_abs_diff": 4.656612873077393e-10,
+   "dividend_reconciliation_max_abs_diff": 0.0,
+   "lot_reconciliation_max_abs_diff": 3.637978807091713e-11,
+   "n_fills": 20413,
+   "n_batches": 1816,
+   "account_days": 25200,
+   "config": {
+    "seed": 300,
+    "n_accounts": 50,
+    "days": 504,
+    "scenario": "base",
+    "pm": "aware",
+    "gate": true,
+    "signal": "zero",
+    "drift": 0.04,
+    "calendar": 63,
+    "tau": 0.05,
+    "buf": 0.005,
+    "anchor": true,
+    "execution": "next_open",
+    "costs": "impact",
+    "fill_fail": 0.01,
+    "prefix_safe": true,
+    "restricted_liquidation": false,
+    "lots": "hifo",
+    "wave": true,
+    "dup_events": false,
+    "prefix_nudge": true,
+    "prefix_order": true,
+    "resubmit": 5,
+    "dq": null
+   },
+   "ledger_hash": "044e13eadea41b4b39702b5b864eae7d7bdf98b3c715fd586020c9b36f2ed6a0",
+   "wall_s": 349.0983547999931,
+   "peak_mem_mb": 11.967413902282715,
+   "exempt_episode_list": [
+    [
+     36,
+     "position_cap:FIN_B",
+     224,
+     299,
+     "firm restricted list"
+    ]
+   ],
+   "unresolved_list": []
+  },
+  {
+   "sharpe_median": -1.2988556148423969,
+   "bench_sharpe_median": -1.2153466555004735,
+   "sharpe_gap_median": -0.09813661845914079,
+   "ann_return_median": -0.13048566259691224,
+   "bench_ann_return_median": -0.18740630836766903,
+   "ann_vol_median": 0.12360306764105115,
+   "max_drawdown_median": 0.27364384084055715,
+   "bench_max_drawdown_median": 0.3734471373775875,
+   "turnover_median": 0.4813243196139715,
+   "turnover_max": 1.0782802587647158,
+   "cost_bps_median": 3.7215104304246194,
+   "vol_within_cap_frac": 1.0,
+   "tracking_error_median": 0.06013498723868869,
+   "cvar95_daily_median": 0.02006831363291496,
+   "buyhold_sharpe_median": -1.2800852850663071,
+   "one_over_n_sharpe_median": -1.266584944940804,
+   "withdrawal_shortfalls": 0,
+   "proposals": 3987,
+   "approved_first": 945,
+   "repaired": 2894,
+   "remediated": 1531,
+   "no_trade": 148,
+   "pm_fail": 0,
+   "triggers": 3987,
+   "open_unresolved": 321.0,
+   "resubmitted": 392,
+   "gate_checks": 48326,
+   "gate_rejections": 33521,
+   "runtime_s": 1813.8191595000098,
+   "exec_orders": 41533,
+   "exec_partial": 291,
+   "exec_unfilled": 101,
+   "exec_cancelled": 2623,
+   "exec_limit_capped": 0,
+   "exec_venue_fail": 392,
+   "realized_st_bp_median": -563.1607923103892,
+   "realized_lt_bp_median": -29.694587220875416,
+   "est_tax_bp_median": 0.0,
+   "wash_sales": 5751,
+   "disallowed_bp_median": 676.4225897316401,
+   "active_breaches": 0,
+   "unsuitable_trades": 0,
+   "passive_open_nonexempt": 0,
+   "passive_open_exempt": 0,
+   "unresolved_after_window": 321,
+   "eod_awaiting_nonexempt": 2003,
+   "eod_awaiting_exempt": 0,
+   "nonexempt_episode_max_days": 42,
+   "exempt_episodes": 0,
+   "exempt_episode_max_days": 0,
+   "exempt_reasons": {},
+   "risk_budget_active": 0,
+   "prefix_nudge_exempt": 0,
+   "prefix_nudge_max_increase": 0.0,
+   "risk_budget_exceed_days": 492,
+   "overdrafts": 0,
+   "approval_discrepancies": 0,
+   "fill_structure_violations": 0,
+   "cost_cap_violations": 0,
+   "reconciliation_max_abs_diff": 4.656612873077393e-10,
+   "dividend_reconciliation_max_abs_diff": 0.0,
+   "lot_reconciliation_max_abs_diff": 2.1827872842550278e-10,
+   "n_fills": 41432,
+   "n_batches": 5735,
+   "account_days": 25200,
+   "config": {
+    "seed": 300,
+    "n_accounts": 50,
+    "days": 504,
+    "scenario": "bear",
+    "pm": "aware",
+    "gate": true,
+    "signal": "zero",
+    "drift": 0.04,
+    "calendar": 63,
+    "tau": 0.05,
+    "buf": 0.005,
+    "anchor": true,
+    "execution": "next_open",
+    "costs": "impact",
+    "fill_fail": 0.01,
+    "prefix_safe": true,
+    "restricted_liquidation": false,
+    "lots": "hifo",
+    "wave": false,
+    "dup_events": false,
+    "prefix_nudge": true,
+    "prefix_order": true,
+    "resubmit": 5,
+    "dq": null
+   },
+   "ledger_hash": "c231403e1265401a6dd01222537a1007ce733fe3ffeb623f6b5db2a00f998bb6",
+   "wall_s": 1826.6730030000035,
+   "peak_mem_mb": 23.472627639770508,
+   "exempt_episode_list": [],
+   "unresolved_list": [
+    [
+     9,
+     1,
+     "min:equity"
+    ],
+    [
+     9,
+     2,
+     "min:equity"
+    ],
+    [
+     9,
+     3,
+     "min:equity"
+    ],
+    [
+     9,
+     5,
+     "min:equity"
+    ],
+    [
+     9,
+     6,
+     "min:equity"
+    ],
+    [
+     9,
+     7,
+     "min:equity"
+    ],
+    [
+     9,
+     8,
+     "min:equity"
+    ],
+    [
+     9,
+     10,
+     "min:equity"
+    ],
+    [
+     9,
+     11,
+     "min:equity"
+    ],
+    [
+     9,
+     12,
+     "min:equity"
+    ],
+    [
+     9,
+     14,
+     "min:equity"
+    ],
+    [
+     9,
+     15,
+     "min:equity"
+    ],
+    [
+     9,
+     18,
+     "min:equity"
+    ],
+    [
+     9,
+     19,
+     "min:equity"
+    ],
+    [
+     9,
+     25,
+     "min:equity"
+    ],
+    [
+     9,
+     27,
+     "min:equity"
+    ],
+    [
+     9,
+     28,
+     "min:equity"
+    ],
+    [
+     9,
+     31,
+     "min:equity"
+    ],
+    [
+     9,
+     34,
+     "min:equity"
+    ],
+    [
+     9,
+     35,
+     "min:equity"
+    ],
+    [
+     9,
+     36,
+     "min:equity"
+    ],
+    [
+     9,
+     37,
+     "min:equity"
+    ],
+    [
+     9,
+     39,
+     "min:equity"
+    ],
+    [
+     9,
+     41,
+     "min:equity"
+    ],
+    [
+     9,
+     42,
+     "min:equity"
+    ],
+    [
+     9,
+     46,
+     "min:equity"
+    ],
+    [
+     9,
+     47,
+     "min:equity"
+    ],
+    [
+     9,
+     48,
+     "min:equity"
+    ],
+    [
+     10,
+     1,
+     "min:equity"
+    ],
+    [
+     10,
+     2,
+     "min:equity"
+    ],
+    [
+     10,
+     3,
+     "min:equity"
+    ],
+    [
+     10,
+     5,
+     "min:equity"
+    ],
+    [
+     10,
+     6,
+     "min:equity"
+    ],
+    [
+     10,
+     7,
+     "min:equity"
+    ],
+    [
+     10,
+     8,
+     "min:equity"
+    ],
+    [
+     10,
+     10,
+     "min:equity"
+    ],
+    [
+     10,
+     11,
+     "min:equity"
+    ],
+    [
+     10,
+     12,
+     "min:equity"
+    ],
+    [
+     10,
+     14,
+     "min:equity"
+    ],
+    [
+     10,
+     18,
+     "min:equity"
+    ],
+    [
+     10,
+     19,
+     "min:equity"
+    ],
+    [
+     10,
+     25,
+     "min:equity"
+    ],
+    [
+     10,
+     27,
+     "min:equity"
+    ],
+    [
+     10,
+     28,
+     "min:equity"
+    ],
+    [
+     10,
+     31,
+     "min:equity"
+    ],
+    [
+     10,
+     34,
+     "min:equity"
+    ],
+    [
+     10,
+     35,
+     "min:equity"
+    ],
+    [
+     10,
+     36,
+     "min:equity"
+    ],
+    [
+     10,
+     37,
+     "min:equity"
+    ],
+    [
+     10,
+     39,
+     "min:equity"
+    ]
+   ]
+  },
+  {
+   "sharpe_median": -0.029944308593161884,
+   "bench_sharpe_median": -0.06107131241658416,
+   "sharpe_gap_median": 0.03838629679392049,
+   "ann_return_median": 0.021182954566266288,
+   "bench_ann_return_median": 0.01607698003686009,
+   "ann_vol_median": 0.10697804272551911,
+   "max_drawdown_median": 0.09086208338553964,
+   "bench_max_drawdown_median": 0.1196166856422397,
+   "turnover_median": 0.3610426450180527,
+   "turnover_max": 0.6653540428659372,
+   "cost_bps_median": 2.676611146793547,
+   "vol_within_cap_frac": 1.0,
+   "tracking_error_median": 0.02071020680028173,
+   "cvar95_daily_median": 0.01564916152585794,
+   "buyhold_sharpe_median": 0.030968888985350964,
+   "one_over_n_sharpe_median": 0.25652904275022076,
+   "withdrawal_shortfalls": 0,
+   "proposals": 3157,
+   "approved_first": 1175,
+   "repaired": 976,
+   "remediated": 403,
+   "no_trade": 1006,
+   "pm_fail": 0,
+   "triggers": 3172,
+   "open_unresolved": 397.0,
+   "resubmitted": 198,
+   "gate_checks": 29364,
+   "gate_rejections": 23255,
+   "runtime_s": 1897.1327677000081,
+   "exec_orders": 21944,
+   "exec_partial": 150,
+   "exec_unfilled": 48,
+   "exec_cancelled": 1252,
+   "exec_limit_capped": 0,
+   "exec_venue_fail": 198,
+   "realized_st_bp_median": -62.083033789073404,
+   "realized_lt_bp_median": 41.58512630042198,
+   "est_tax_bp_median": 9.318708398328528,
+   "wash_sales": 1512,
+   "disallowed_bp_median": 52.122432233753315,
+   "active_breaches": 0,
+   "unsuitable_trades": 0,
+   "passive_open_nonexempt": 0,
+   "passive_open_exempt": 0,
+   "unresolved_after_window": 403,
+   "eod_awaiting_nonexempt": 535,
+   "eod_awaiting_exempt": 76,
+   "nonexempt_episode_max_days": 168,
+   "exempt_episodes": 1,
+   "exempt_episode_max_days": 76,
+   "exempt_reasons": {
+    "firm restricted list": 1
+   },
+   "risk_budget_active": 0,
+   "prefix_nudge_exempt": 0,
+   "prefix_nudge_max_increase": 0.0,
+   "risk_budget_exceed_days": 1826,
+   "overdrafts": 0,
+   "approval_discrepancies": 0,
+   "fill_structure_violations": 0,
+   "cost_cap_violations": 0,
+   "reconciliation_max_abs_diff": 4.656612873077393e-10,
+   "dividend_reconciliation_max_abs_diff": 0.0,
+   "lot_reconciliation_max_abs_diff": 1.8189894035458565e-11,
+   "n_fills": 21896,
+   "n_batches": 2733,
+   "account_days": 25200,
+   "config": {
+    "seed": 300,
+    "n_accounts": 50,
+    "days": 504,
+    "scenario": "gap",
+    "pm": "aware",
+    "gate": true,
+    "signal": "zero",
+    "drift": 0.04,
+    "calendar": 63,
+    "tau": 0.05,
+    "buf": 0.005,
+    "anchor": true,
+    "execution": "next_open",
+    "costs": "impact",
+    "fill_fail": 0.01,
+    "prefix_safe": true,
+    "restricted_liquidation": false,
+    "lots": "hifo",
+    "wave": false,
+    "dup_events": false,
+    "prefix_nudge": true,
+    "prefix_order": true,
+    "resubmit": 5,
+    "dq": null
+   },
+   "ledger_hash": "4a26579cd70c613ac375aed06dd50526d6fff30befe0075cc7520feb5a308d9b",
+   "wall_s": 1907.2165377000056,
+   "peak_mem_mb": 14.48095989227295,
+   "exempt_episode_list": [
+    [
+     36,
+     "position_cap:FIN_B",
+     224,
+     299,
+     "firm restricted list"
+    ]
+   ],
+   "unresolved_list": [
+    [
+     256,
+     36,
+     "min:bond"
+    ],
+    [
+     288,
+     12,
+     "min:bond"
+    ],
+    [
+     288,
+     26,
+     "min:bond"
+    ],
+    [
+     288,
+     33,
+     "min:bond"
+    ],
+    [
+     288,
+     44,
+     "min:bond"
+    ],
+    [
+     288,
+     45,
+     "min:bond"
+    ],
+    [
+     295,
+     36,
+     "min:bond"
+    ],
+    [
+     296,
+     36,
+     "min:bond"
+    ],
+    [
+     297,
+     36,
+     "min:bond"
+    ],
+    [
+     298,
+     36,
+     "min:bond"
+    ],
+    [
+     299,
+     36,
+     "min:bond"
+    ],
+    [
+     300,
+     36,
+     "position_cap:FIN_B"
+    ],
+    [
+     300,
+     36,
+     "min:bond"
+    ],
+    [
+     301,
+     36,
+     "position_cap:FIN_B"
+    ],
+    [
+     301,
+     36,
+     "min:bond"
+    ],
+    [
+     302,
+     36,
+     "position_cap:FIN_B"
+    ],
+    [
+     303,
+     36,
+     "position_cap:FIN_B"
+    ],
+    [
+     304,
+     36,
+     "position_cap:FIN_B"
+    ],
+    [
+     305,
+     36,
+     "position_cap:FIN_B"
+    ],
+    [
+     305,
+     36,
+     "min:bond"
+    ],
+    [
+     306,
+     36,
+     "position_cap:FIN_B"
+    ],
+    [
+     307,
+     36,
+     "position_cap:FIN_B"
+    ],
+    [
+     307,
+     36,
+     "min:bond"
+    ],
+    [
+     308,
+     36,
+     "position_cap:FIN_B"
+    ],
+    [
+     308,
+     36,
+     "min:bond"
+    ],
+    [
+     309,
+     36,
+     "position_cap:FIN_B"
+    ],
+    [
+     309,
+     36,
+     "min:bond"
+    ],
+    [
+     315,
+     36,
+     "min:bond"
+    ],
+    [
+     316,
+     36,
+     "min:bond"
+    ],
+    [
+     317,
+     36,
+     "min:bond"
+    ],
+    [
+     318,
+     36,
+     "min:bond"
+    ],
+    [
+     319,
+     36,
+     "min:bond"
+    ],
+    [
+     337,
+     36,
+     "min:bond"
+    ],
+    [
+     338,
+     36,
+     "min:bond"
+    ],
+    [
+     339,
+     36,
+     "min:bond"
+    ],
+    [
+     340,
+     36,
+     "min:bond"
+    ],
+    [
+     341,
+     36,
+     "min:bond"
+    ],
+    [
+     342,
+     36,
+     "min:bond"
+    ],
+    [
+     343,
+     36,
+     "min:bond"
+    ],
+    [
+     344,
+     36,
+     "min:bond"
+    ],
+    [
+     346,
+     36,
+     "min:bond"
+    ],
+    [
+     347,
+     36,
+     "min:bond"
+    ],
+    [
+     348,
+     36,
+     "min:bond"
+    ],
+    [
+     350,
+     36,
+     "min:bond"
+    ],
+    [
+     350,
+     45,
+     "min:bond"
+    ],
+    [
+     351,
+     36,
+     "min:bond"
+    ],
+    [
+     351,
+     45,
+     "min:bond"
+    ],
+    [
+     352,
+     36,
+     "min:bond"
+    ],
+    [
+     352,
+     45,
+     "min:bond"
+    ],
+    [
+     353,
+     36,
+     "min:bond"
+    ]
+   ]
+  },
+  {
+   "sharpe_median": 0.11679070554388979,
+   "bench_sharpe_median": 0.12988725410330101,
+   "sharpe_gap_median": -0.012472096625464106,
+   "ann_return_median": 0.03698013091007446,
+   "bench_ann_return_median": 0.038149162155238114,
+   "ann_vol_median": 0.08307501790592976,
+   "max_drawdown_median": 0.0739266117235855,
+   "bench_max_drawdown_median": 0.07335718448518369,
+   "turnover_median": 0.16966408959605153,
+   "turnover_max": 0.5266022583332891,
+   "cost_bps_median": 2.42528832790893,
+   "vol_within_cap_frac": 1.0,
+   "tracking_error_median": 0.00553944486723581,
+   "cvar95_daily_median": 0.012459946574788085,
+   "buyhold_sharpe_median": 0.11126613325173146,
+   "one_over_n_sharpe_median": 0.15032640363602998,
+   "withdrawal_shortfalls": 0,
+   "proposals": 1457,
+   "approved_first": 1214,
+   "repaired": 241,
+   "remediated": 103,
+   "no_trade": 2,
+   "pm_fail": 0,
+   "triggers": 1460,
+   "open_unresolved": 0.0,
+   "resubmitted": 165,
+   "gate_checks": 3185,
+   "gate_rejections": 847,
+   "runtime_s": 300.8168696000066,
+   "exec_orders": 18623,
+   "exec_partial": 127,
+   "exec_unfilled": 39,
+   "exec_cancelled": 1306,
+   "exec_limit_capped": 7,
+   "exec_venue_fail": 159,
+   "realized_st_bp_median": -57.124388980947984,
+   "realized_lt_bp_median": 7.401962527256667,
+   "est_tax_bp_median": 1.6623011241918932,
+   "wash_sales": 1244,
+   "disallowed_bp_median": 28.770457642145015,
+   "active_breaches": 0,
+   "unsuitable_trades": 0,
+   "passive_open_nonexempt": 0,
+   "passive_open_exempt": 0,
+   "unresolved_after_window": 0,
+   "eod_awaiting_nonexempt": 222,
+   "eod_awaiting_exempt": 78,
+   "nonexempt_episode_max_days": 2,
+   "exempt_episodes": 2,
+   "exempt_episode_max_days": 76,
+   "exempt_reasons": {
+    "halted": 1,
+    "firm restricted list": 1
+   },
+   "risk_budget_active": 0,
+   "prefix_nudge_exempt": 2,
+   "prefix_nudge_max_increase": 2.2756922718469852e-07,
+   "risk_budget_exceed_days": 21,
+   "overdrafts": 0,
+   "approval_discrepancies": 0,
+   "fill_structure_violations": 0,
+   "cost_cap_violations": 0,
+   "reconciliation_max_abs_diff": 4.656612873077393e-10,
+   "dividend_reconciliation_max_abs_diff": 0.0,
+   "lot_reconciliation_max_abs_diff": 3.61524143954739e-11,
+   "n_fills": 18584,
+   "n_batches": 1722,
+   "account_days": 25200,
+   "config": {
+    "seed": 300,
+    "n_accounts": 50,
+    "days": 504,
+    "scenario": "illiquid",
+    "pm": "aware",
+    "gate": true,
+    "signal": "zero",
+    "drift": 0.04,
+    "calendar": 63,
+    "tau": 0.05,
+    "buf": 0.005,
+    "anchor": true,
+    "execution": "next_open",
+    "costs": "impact",
+    "fill_fail": 0.01,
+    "prefix_safe": true,
+    "restricted_liquidation": false,
+    "lots": "hifo",
+    "wave": false,
+    "dup_events": false,
+    "prefix_nudge": true,
+    "prefix_order": true,
+    "resubmit": 5,
+    "dq": null
+   },
+   "ledger_hash": "773f57a6d54efcbc7227be208a746737d88edda94d1a31ccde1dc0703f0a9bf2",
+   "wall_s": 322.66070019998006,
+   "peak_mem_mb": 11.745360374450684,
+   "exempt_episode_list": [
+    [
+     36,
+     "position_cap:ENGY_B",
+     224,
+     225,
+     "halted"
+    ],
+    [
+     36,
+     "position_cap:FIN_B",
+     224,
+     299,
+     "firm restricted list"
+    ]
+   ],
+   "unresolved_list": []
+  },
+  {
+   "sharpe_median": 0.1319531764973627,
+   "bench_sharpe_median": 0.1349149688905689,
+   "sharpe_gap_median": -0.005791626722712759,
+   "ann_return_median": 0.03847937940626456,
+   "bench_ann_return_median": 0.038183591869878075,
+   "ann_vol_median": 0.0737336629638275,
+   "max_drawdown_median": 0.07313214739572421,
+   "bench_max_drawdown_median": 0.07335718448518369,
+   "turnover_median": 0.17273640954589306,
+   "turnover_max": 0.5462206002707606,
+   "cost_bps_median": 2.100801240410425,
+   "vol_within_cap_frac": 1.0,
+   "tracking_error_median": 0.006671205452603181,
+   "cvar95_daily_median": 0.011405730336117255,
+   "buyhold_sharpe_median": 0.11657672979297826,
+   "one_over_n_sharpe_median": 0.18680445261517006,
+   "withdrawal_shortfalls": 0,
+   "proposals": 1476,
+   "approved_first": 1236,
+   "repaired": 239,
+   "remediated": 74,
+   "no_trade": 1,
+   "pm_fail": 0,
+   "triggers": 1489,
+   "open_unresolved": 0.0,
+   "resubmitted": 165,
+   "gate_checks": 3629,
+   "gate_rejections": 1167,
+   "runtime_s": 321.2377467000042,
+   "exec_orders": 19220,
+   "exec_partial": 116,
+   "exec_unfilled": 49,
+   "exec_cancelled": 1302,
+   "exec_limit_capped": 0,
+   "exec_venue_fail": 165,
+   "realized_st_bp_median": -99.54355066816287,
+   "realized_lt_bp_median": 4.202448473483396,
+   "est_tax_bp_median": 0.8457850101100443,
+   "wash_sales": 1254,
+   "disallowed_bp_median": 17.94512484657807,
+   "active_breaches": 0,
+   "unsuitable_trades": 0,
+   "passive_open_nonexempt": 0,
+   "passive_open_exempt": 0,
+   "unresolved_after_window": 0,
+   "eod_awaiting_nonexempt": 224,
+   "eod_awaiting_exempt": 76,
+   "nonexempt_episode_max_days": 3,
+   "exempt_episodes": 1,
+   "exempt_episode_max_days": 76,
+   "exempt_reasons": {
+    "firm restricted list": 1
+   },
+   "risk_budget_active": 0,
+   "prefix_nudge_exempt": 1,
+   "prefix_nudge_max_increase": 2.3124024850496028e-07,
+   "risk_budget_exceed_days": 12,
+   "overdrafts": 0,
+   "approval_discrepancies": 0,
+   "fill_structure_violations": 0,
+   "cost_cap_violations": 0,
+   "reconciliation_max_abs_diff": 4.656612873077393e-10,
+   "dividend_reconciliation_max_abs_diff": 0.0,
+   "lot_reconciliation_max_abs_diff": 4.8203219193965197e-11,
+   "n_fills": 19171,
+   "n_batches": 1714,
+   "account_days": 25200,
+   "config": {
+    "seed": 300,
+    "n_accounts": 50,
+    "days": 504,
+    "scenario": "ca",
+    "pm": "aware",
+    "gate": true,
+    "signal": "zero",
+    "drift": 0.04,
+    "calendar": 63,
+    "tau": 0.05,
+    "buf": 0.005,
+    "anchor": true,
+    "execution": "next_open",
+    "costs": "impact",
+    "fill_fail": 0.01,
+    "prefix_safe": true,
+    "restricted_liquidation": false,
+    "lots": "hifo",
+    "wave": false,
+    "dup_events": false,
+    "prefix_nudge": true,
+    "prefix_order": true,
+    "resubmit": 5,
+    "dq": null
+   },
+   "ledger_hash": "8e3f25591a3d8cf98ca4b33f6d72997f4ef85a7cdeefd7b0e82458a7cf36a524",
+   "wall_s": 343.8914993000217,
+   "peak_mem_mb": 12.447675704956055,
+   "exempt_episode_list": [
+    [
+     36,
+     "position_cap:FIN_B",
+     224,
+     299,
+     "firm restricted list"
+    ]
+   ],
+   "unresolved_list": []
+  },
+  {
+   "sharpe_median": -1.2933141717530237,
+   "bench_sharpe_median": -1.1215206157425788,
+   "sharpe_gap_median": -0.15069946183333993,
+   "ann_return_median": -0.15739109219748038,
+   "bench_ann_return_median": -0.20639556131291792,
+   "ann_vol_median": 0.14042488830158156,
+   "max_drawdown_median": 0.31587208139239314,
+   "bench_max_drawdown_median": 0.4028782722750017,
+   "turnover_median": 0.7337509975023252,
+   "turnover_max": 1.2044709217729488,
+   "cost_bps_median": 5.57313113553215,
+   "vol_within_cap_frac": 0.1,
+   "tracking_error_median": 0.07202753196880954,
+   "cvar95_daily_median": 0.024128127999087687,
+   "buyhold_sharpe_median": -1.207191765805926,
+   "one_over_n_sharpe_median": -1.1506092273050228,
+   "withdrawal_shortfalls": 0,
+   "proposals": 4517,
+   "approved_first": 976,
+   "repaired": 2934,
+   "remediated": 1189,
+   "no_trade": 607,
+   "pm_fail": 0,
+   "triggers": 4520,
+   "open_unresolved": 580.0,
+   "resubmitted": 2088,
+   "gate_checks": 56943,
+   "gate_rejections": 40426,
+   "runtime_s": 1644.130598000018,
+   "exec_orders": 40151,
+   "exec_partial": 1524,
+   "exec_unfilled": 565,
+   "exec_cancelled": 11800,
+   "exec_limit_capped": 10,
+   "exec_venue_fail": 2079,
+   "realized_st_bp_median": -865.1151047282104,
+   "realized_lt_bp_median": -274.03160868011787,
+   "est_tax_bp_median": 0.0,
+   "wash_sales": 5468,
+   "disallowed_bp_median": 898.962600010139,
+   "active_breaches": 0,
+   "unsuitable_trades": 0,
+   "passive_open_nonexempt": 0,
+   "passive_open_exempt": 0,
+   "unresolved_after_window": 581,
+   "eod_awaiting_nonexempt": 2110,
+   "eod_awaiting_exempt": 2,
+   "nonexempt_episode_max_days": 133,
+   "exempt_episodes": 1,
+   "exempt_episode_max_days": 2,
+   "exempt_reasons": {
+    "halted": 1
+   },
+   "risk_budget_active": 0,
+   "prefix_nudge_exempt": 10,
+   "prefix_nudge_max_increase": 1.5737404337967664e-05,
+   "risk_budget_exceed_days": 1562,
+   "overdrafts": 0,
+   "approval_discrepancies": 0,
+   "fill_structure_violations": 0,
+   "cost_cap_violations": 0,
+   "reconciliation_max_abs_diff": 9.313225746154785e-10,
+   "dividend_reconciliation_max_abs_diff": 0.0,
+   "lot_reconciliation_max_abs_diff": 4.802132025361061e-10,
+   "n_fills": 39586,
+   "n_batches": 7075,
+   "account_days": 25200,
+   "config": {
+    "seed": 300,
+    "n_accounts": 50,
+    "days": 504,
+    "scenario": "compound",
+    "pm": "aware",
+    "gate": true,
+    "signal": "zero",
+    "drift": 0.04,
+    "calendar": 63,
+    "tau": 0.05,
+    "buf": 0.005,
+    "anchor": true,
+    "execution": "next_open",
+    "costs": "impact",
+    "fill_fail": 0.05,
+    "prefix_safe": true,
+    "restricted_liquidation": false,
+    "lots": "hifo",
+    "wave": true,
+    "dup_events": false,
+    "prefix_nudge": true,
+    "prefix_order": true,
+    "resubmit": 5,
+    "dq": null
+   },
+   "ledger_hash": "9487c776ed4b0eebdfba5f75842811ea3487d452e1f29c0d8fa1cd520664a1bb",
+   "wall_s": 1666.5073430000048,
+   "peak_mem_mb": 25.42265796661377,
+   "exempt_episode_list": [
+    [
+     27,
+     "position_cap:TOBC_A",
+     223,
+     224,
+     "halted"
+    ]
+   ],
+   "unresolved_list": [
+    [
+     101,
+     7,
+     "min:equity"
+    ],
+    [
+     101,
+     27,
+     "min:equity"
+    ],
+    [
+     102,
+     7,
+     "min:equity"
+    ],
+    [
+     102,
+     27,
+     "min:equity"
+    ],
+    [
+     103,
+     7,
+     "min:equity"
+    ],
+    [
+     103,
+     27,
+     "min:equity"
+    ],
+    [
+     104,
+     7,
+     "min:equity"
+    ],
+    [
+     104,
+     27,
+     "min:equity"
+    ],
+    [
+     105,
+     7,
+     "min:equity"
+    ],
+    [
+     105,
+     27,
+     "min:equity"
+    ],
+    [
+     106,
+     7,
+     "min:equity"
+    ],
+    [
+     106,
+     27,
+     "min:equity"
+    ],
+    [
+     107,
+     7,
+     "min:equity"
+    ],
+    [
+     107,
+     27,
+     "min:equity"
+    ],
+    [
+     108,
+     7,
+     "min:equity"
+    ],
+    [
+     108,
+     27,
+     "min:equity"
+    ],
+    [
+     112,
+     7,
+     "min:equity"
+    ],
+    [
+     115,
+     7,
+     "min:equity"
+    ],
+    [
+     116,
+     7,
+     "min:equity"
+    ],
+    [
+     116,
+     27,
+     "min:equity"
+    ],
+    [
+     117,
+     7,
+     "min:equity"
+    ],
+    [
+     117,
+     27,
+     "min:equity"
+    ],
+    [
+     118,
+     7,
+     "min:equity"
+    ],
+    [
+     118,
+     27,
+     "min:equity"
+    ],
+    [
+     119,
+     7,
+     "min:equity"
+    ],
+    [
+     127,
+     7,
+     "min:equity"
+    ],
+    [
+     127,
+     27,
+     "min:equity"
+    ],
+    [
+     128,
+     7,
+     "min:equity"
+    ],
+    [
+     128,
+     27,
+     "min:equity"
+    ],
+    [
+     129,
+     7,
+     "min:equity"
+    ],
+    [
+     129,
+     27,
+     "min:equity"
+    ],
+    [
+     130,
+     7,
+     "min:equity"
+    ],
+    [
+     130,
+     27,
+     "min:equity"
+    ],
+    [
+     131,
+     7,
+     "min:equity"
+    ],
+    [
+     131,
+     27,
+     "min:equity"
+    ],
+    [
+     132,
+     7,
+     "min:equity"
+    ],
+    [
+     133,
+     7,
+     "min:equity"
+    ],
+    [
+     134,
+     7,
+     "min:equity"
+    ],
+    [
+     135,
+     7,
+     "min:equity"
+    ],
+    [
+     136,
+     7,
+     "min:equity"
+    ],
+    [
+     137,
+     7,
+     "min:equity"
+    ],
+    [
+     138,
+     7,
+     "min:equity"
+    ],
+    [
+     139,
+     7,
+     "min:equity"
+    ],
+    [
+     139,
+     27,
+     "min:equity"
+    ],
+    [
+     140,
+     7,
+     "min:equity"
+    ],
+    [
+     143,
+     7,
+     "min:equity"
+    ],
+    [
+     148,
+     7,
+     "min:equity"
+    ],
+    [
+     149,
+     7,
+     "min:equity"
+    ],
+    [
+     150,
+     7,
+     "min:equity"
+    ],
+    [
+     151,
+     7,
+     "min:equity"
+    ]
+   ]
+  },
+  {
+   "sharpe_median": -0.7151481671404987,
+   "bench_sharpe_median": -0.7504230423802107,
+   "sharpe_gap_median": 0.03399656497011555,
+   "ann_return_median": -0.04083673373330343,
+   "bench_ann_return_median": -0.04456400694128093,
+   "ann_vol_median": 0.09213261294578381,
+   "max_drawdown_median": 0.11230764549272176,
+   "bench_max_drawdown_median": 0.12251908133207101,
+   "turnover_median": 0.47668675046060516,
+   "turnover_max": 0.7341043792521531,
+   "cost_bps_median": 3.1926939130244167,
+   "vol_within_cap_frac": 1.0,
+   "tracking_error_median": 0.009451564215104295,
+   "cvar95_daily_median": 0.014192605244232676,
+   "buyhold_sharpe_median": -0.7677907323299529,
+   "one_over_n_sharpe_median": -0.8200575357717362,
+   "withdrawal_shortfalls": 0,
+   "proposals": 1614,
+   "approved_first": 1395,
+   "repaired": 219,
+   "remediated": 120,
+   "no_trade": 0,
+   "pm_fail": 0,
+   "triggers": 1614,
+   "open_unresolved": 0.0,
+   "resubmitted": 199,
+   "gate_checks": 3951,
+   "gate_rejections": 1249,
+   "runtime_s": 326.087440400006,
+   "exec_orders": 19966,
+   "exec_partial": 133,
+   "exec_unfilled": 66,
+   "exec_cancelled": 1374,
+   "exec_limit_capped": 0,
+   "exec_venue_fail": 199,
+   "realized_st_bp_median": -97.80950986021739,
+   "realized_lt_bp_median": -97.53536700672018,
+   "est_tax_bp_median": 0.0,
+   "wash_sales": 1322,
+   "disallowed_bp_median": 22.2703079103712,
+   "active_breaches": 0,
+   "unsuitable_trades": 0,
+   "passive_open_nonexempt": 0,
+   "passive_open_exempt": 0,
+   "unresolved_after_window": 0,
+   "eod_awaiting_nonexempt": 286,
+   "eod_awaiting_exempt": 0,
+   "nonexempt_episode_max_days": 2,
+   "exempt_episodes": 0,
+   "exempt_episode_max_days": 0,
+   "exempt_reasons": {},
+   "risk_budget_active": 0,
+   "prefix_nudge_exempt": 17,
+   "prefix_nudge_max_increase": 4.0492712432671496e-05,
+   "risk_budget_exceed_days": 44,
+   "overdrafts": 0,
+   "approval_discrepancies": 0,
+   "fill_structure_violations": 0,
+   "cost_cap_violations": 0,
+   "reconciliation_max_abs_diff": 2.3283064365386963e-10,
+   "dividend_reconciliation_max_abs_diff": 0.0,
+   "lot_reconciliation_max_abs_diff": 5.093170329928398e-11,
+   "n_fills": 19900,
+   "n_batches": 1932,
+   "account_days": 25200,
+   "config": {
+    "seed": 301,
+    "n_accounts": 50,
+    "days": 504,
+    "scenario": "base",
+    "pm": "aware",
+    "gate": true,
+    "signal": "zero",
+    "drift": 0.04,
+    "calendar": 63,
+    "tau": 0.05,
+    "buf": 0.005,
+    "anchor": true,
+    "execution": "next_open",
+    "costs": "impact",
+    "fill_fail": 0.01,
+    "prefix_safe": true,
+    "restricted_liquidation": false,
+    "lots": "hifo",
+    "wave": true,
+    "dup_events": false,
+    "prefix_nudge": true,
+    "prefix_order": true,
+    "resubmit": 5,
+    "dq": null
+   },
+   "ledger_hash": "e03785da4de12fa2b31246bacb44dbdfbf65c5ce27d2dbb521c682570bb899f1",
+   "wall_s": 348.40761080000084,
+   "peak_mem_mb": 11.94115161895752,
+   "exempt_episode_list": [],
+   "unresolved_list": []
+  },
+  {
+   "sharpe_median": -2.057727070414232,
+   "bench_sharpe_median": -2.10145612066213,
+   "sharpe_gap_median": 0.032143265923920916,
+   "ann_return_median": -0.20632505417391905,
+   "bench_ann_return_median": -0.26289842648107353,
+   "ann_vol_median": 0.12277128648086999,
+   "max_drawdown_median": 0.3915232214813094,
+   "bench_max_drawdown_median": 0.47680344027932775,
+   "turnover_median": 0.34631956185090756,
+   "turnover_max": 0.5696348008058227,
+   "cost_bps_median": 3.271202644842637,
+   "vol_within_cap_frac": 1.0,
+   "tracking_error_median": 0.033867842768141365,
+   "cvar95_daily_median": 0.01932170062853879,
+   "buyhold_sharpe_median": -1.7820054720992229,
+   "one_over_n_sharpe_median": -2.2687026772544145,
+   "withdrawal_shortfalls": 0,
+   "proposals": 2551,
+   "approved_first": 1495,
+   "repaired": 1052,
+   "remediated": 767,
+   "no_trade": 4,
+   "pm_fail": 0,
+   "triggers": 2551,
+   "open_unresolved": 15.0,
+   "resubmitted": 307,
+   "gate_checks": 15461,
+   "gate_rejections": 8717,
+   "runtime_s": 730.6159856999875,
+   "exec_orders": 29504,
+   "exec_partial": 223,
+   "exec_unfilled": 84,
+   "exec_cancelled": 2264,
+   "exec_limit_capped": 0,
+   "exec_venue_fail": 307,
+   "realized_st_bp_median": -154.65983449797932,
+   "realized_lt_bp_median": -23.471140284108845,
+   "est_tax_bp_median": 0.0,
+   "wash_sales": 2839,
+   "disallowed_bp_median": 510.3593280063468,
+   "active_breaches": 0,
+   "unsuitable_trades": 0,
+   "passive_open_nonexempt": 0,
+   "passive_open_exempt": 0,
+   "unresolved_after_window": 45,
+   "eod_awaiting_nonexempt": 1204,
+   "eod_awaiting_exempt": 0,
+   "nonexempt_episode_max_days": 16,
+   "exempt_episodes": 0,
+   "exempt_episode_max_days": 0,
+   "exempt_reasons": {},
+   "risk_budget_active": 0,
+   "prefix_nudge_exempt": 1,
+   "prefix_nudge_max_increase": 9.109330746381872e-07,
+   "risk_budget_exceed_days": 205,
+   "overdrafts": 0,
+   "approval_discrepancies": 0,
+   "fill_structure_violations": 0,
+   "cost_cap_violations": 0,
+   "reconciliation_max_abs_diff": 2.3283064365386963e-10,
+   "dividend_reconciliation_max_abs_diff": 0.0,
+   "lot_reconciliation_max_abs_diff": 8.003553375601768e-11,
+   "n_fills": 29420,
+   "n_batches": 3619,
+   "account_days": 25200,
+   "config": {
+    "seed": 301,
+    "n_accounts": 50,
+    "days": 504,
+    "scenario": "bear",
+    "pm": "aware",
+    "gate": true,
+    "signal": "zero",
+    "drift": 0.04,
+    "calendar": 63,
+    "tau": 0.05,
+    "buf": 0.005,
+    "anchor": true,
+    "execution": "next_open",
+    "costs": "impact",
+    "fill_fail": 0.01,
+    "prefix_safe": true,
+    "restricted_liquidation": false,
+    "lots": "hifo",
+    "wave": false,
+    "dup_events": false,
+    "prefix_nudge": true,
+    "prefix_order": true,
+    "resubmit": 5,
+    "dq": null
+   },
+   "ledger_hash": "8525cc16007224369e73845ea85ef58e2cd06d791b86331b5c08a2add1473454",
+   "wall_s": 755.3489837000088,
+   "peak_mem_mb": 16.56349468231201,
+   "exempt_episode_list": [],
+   "unresolved_list": [
+    [
+     413,
+     12,
+     "position_cap:TECH_C"
+    ],
+    [
+     413,
+     12,
+     "position_cap:PRIV_CR"
+    ],
+    [
+     413,
+     12,
+     "min:bond"
+    ],
+    [
+     414,
+     12,
+     "position_cap:TECH_C"
+    ],
+    [
+     414,
+     12,
+     "position_cap:PRIV_CR"
+    ],
+    [
+     414,
+     12,
+     "min:bond"
+    ],
+    [
+     415,
+     12,
+     "position_cap:TECH_C"
+    ],
+    [
+     415,
+     12,
+     "position_cap:PRIV_CR"
+    ],
+    [
+     415,
+     12,
+     "min:bond"
+    ],
+    [
+     416,
+     12,
+     "position_cap:TECH_C"
+    ],
+    [
+     416,
+     12,
+     "position_cap:PRIV_CR"
+    ],
+    [
+     416,
+     12,
+     "min:bond"
+    ],
+    [
+     417,
+     12,
+     "position_cap:TECH_C"
+    ],
+    [
+     417,
+     12,
+     "position_cap:PRIV_CR"
+    ],
+    [
+     417,
+     12,
+     "min:bond"
+    ],
+    [
+     418,
+     12,
+     "position_cap:TECH_C"
+    ],
+    [
+     418,
+     12,
+     "position_cap:PRIV_CR"
+    ],
+    [
+     418,
+     12,
+     "min:bond"
+    ],
+    [
+     419,
+     12,
+     "position_cap:TECH_C"
+    ],
+    [
+     419,
+     12,
+     "position_cap:PRIV_CR"
+    ],
+    [
+     419,
+     12,
+     "min:bond"
+    ],
+    [
+     420,
+     12,
+     "position_cap:TECH_C"
+    ],
+    [
+     420,
+     12,
+     "position_cap:PRIV_CR"
+    ],
+    [
+     420,
+     12,
+     "min:bond"
+    ],
+    [
+     421,
+     12,
+     "position_cap:TECH_C"
+    ],
+    [
+     421,
+     12,
+     "position_cap:PRIV_CR"
+    ],
+    [
+     421,
+     12,
+     "min:bond"
+    ],
+    [
+     422,
+     12,
+     "position_cap:TECH_C"
+    ],
+    [
+     422,
+     12,
+     "position_cap:PRIV_CR"
+    ],
+    [
+     422,
+     12,
+     "min:bond"
+    ],
+    [
+     423,
+     12,
+     "position_cap:TECH_C"
+    ],
+    [
+     423,
+     12,
+     "position_cap:PRIV_CR"
+    ],
+    [
+     423,
+     12,
+     "min:bond"
+    ],
+    [
+     424,
+     12,
+     "position_cap:TECH_C"
+    ],
+    [
+     424,
+     12,
+     "position_cap:PRIV_CR"
+    ],
+    [
+     424,
+     12,
+     "min:bond"
+    ],
+    [
+     425,
+     12,
+     "position_cap:TECH_C"
+    ],
+    [
+     425,
+     12,
+     "position_cap:PRIV_CR"
+    ],
+    [
+     425,
+     12,
+     "min:bond"
+    ],
+    [
+     426,
+     12,
+     "position_cap:TECH_C"
+    ],
+    [
+     426,
+     12,
+     "position_cap:PRIV_CR"
+    ],
+    [
+     426,
+     12,
+     "min:bond"
+    ],
+    [
+     427,
+     12,
+     "position_cap:TECH_C"
+    ],
+    [
+     427,
+     12,
+     "position_cap:PRIV_CR"
+    ],
+    [
+     427,
+     12,
+     "min:bond"
+    ]
+   ]
+  },
+  {
+   "sharpe_median": -0.915114259696568,
+   "bench_sharpe_median": -0.9880227313906182,
+   "sharpe_gap_median": 0.07388551977879754,
+   "ann_return_median": -0.08051347975574663,
+   "bench_ann_return_median": -0.09342078459142278,
+   "ann_vol_median": 0.10595207605818524,
+   "max_drawdown_median": 0.16275101601699044,
+   "bench_max_drawdown_median": 0.18748623117344643,
+   "turnover_median": 0.24548146294465,
+   "turnover_max": 0.40664774796186987,
+   "cost_bps_median": 2.498354471948641,
+   "vol_within_cap_frac": 0.86,
+   "tracking_error_median": 0.01621884793978791,
+   "cvar95_daily_median": 0.01715517085129182,
+   "buyhold_sharpe_median": -1.0346668227682578,
+   "one_over_n_sharpe_median": -0.9067549595884578,
+   "withdrawal_shortfalls": 0,
+   "proposals": 1975,
+   "approved_first": 1159,
+   "repaired": 586,
+   "remediated": 230,
+   "no_trade": 230,
+   "pm_fail": 0,
+   "triggers": 1976,
+   "open_unresolved": 189.0,
+   "resubmitted": 192,
+   "gate_checks": 14459,
+   "gate_rejections": 10427,
+   "runtime_s": 504.6498069000081,
+   "exec_orders": 19617,
+   "exec_partial": 122,
+   "exec_unfilled": 70,
+   "exec_cancelled": 1357,
+   "exec_limit_capped": 0,
+   "exec_venue_fail": 192,
+   "realized_st_bp_median": -128.422637684345,
+   "realized_lt_bp_median": -64.67259101025141,
+   "est_tax_bp_median": 0.0,
+   "wash_sales": 1499,
+   "disallowed_bp_median": 71.65246484470745,
+   "active_breaches": 0,
+   "unsuitable_trades": 0,
+   "passive_open_nonexempt": 0,
+   "passive_open_exempt": 0,
+   "unresolved_after_window": 189,
+   "eod_awaiting_nonexempt": 380,
+   "eod_awaiting_exempt": 0,
+   "nonexempt_episode_max_days": 168,
+   "exempt_episodes": 0,
+   "exempt_episode_max_days": 0,
+   "exempt_reasons": {},
+   "risk_budget_active": 0,
+   "prefix_nudge_exempt": 2,
+   "prefix_nudge_max_increase": 8.07275431280452e-07,
+   "risk_budget_exceed_days": 618,
+   "overdrafts": 0,
+   "approval_discrepancies": 0,
+   "fill_structure_violations": 0,
+   "cost_cap_violations": 0,
+   "reconciliation_max_abs_diff": 9.313225746154785e-10,
+   "dividend_reconciliation_max_abs_diff": 0.0,
+   "lot_reconciliation_max_abs_diff": 1.0186340659856796e-10,
+   "n_fills": 19547,
+   "n_batches": 2160,
+   "account_days": 25200,
+   "config": {
+    "seed": 301,
+    "n_accounts": 50,
+    "days": 504,
+    "scenario": "gap",
+    "pm": "aware",
+    "gate": true,
+    "signal": "zero",
+    "drift": 0.04,
+    "calendar": 63,
+    "tau": 0.05,
+    "buf": 0.005,
+    "anchor": true,
+    "execution": "next_open",
+    "costs": "impact",
+    "fill_fail": 0.01,
+    "prefix_safe": true,
+    "restricted_liquidation": false,
+    "lots": "hifo",
+    "wave": false,
+    "dup_events": false,
+    "prefix_nudge": true,
+    "prefix_order": true,
+    "resubmit": 5,
+    "dq": null
+   },
+   "ledger_hash": "72c81697a8693df5bf19a5182a6e4823a78db37166304f86bdf3c4aa5d58b18a",
+   "wall_s": 527.7125222999894,
+   "peak_mem_mb": 12.768864631652832,
+   "exempt_episode_list": [],
+   "unresolved_list": [
+    [
+     316,
+     24,
+     "min:bond"
+    ],
+    [
+     318,
+     24,
+     "min:bond"
+    ],
+    [
+     319,
+     24,
+     "min:bond"
+    ],
+    [
+     321,
+     24,
+     "min:bond"
+    ],
+    [
+     325,
+     24,
+     "min:bond"
+    ],
+    [
+     326,
+     24,
+     "min:bond"
+    ],
+    [
+     327,
+     24,
+     "min:bond"
+    ],
+    [
+     328,
+     24,
+     "min:bond"
+    ],
+    [
+     329,
+     24,
+     "min:bond"
+    ],
+    [
+     331,
+     24,
+     "min:bond"
+    ],
+    [
+     332,
+     24,
+     "min:bond"
+    ],
+    [
+     337,
+     24,
+     "min:bond"
+    ],
+    [
+     338,
+     24,
+     "min:bond"
+    ],
+    [
+     339,
+     8,
+     "min:bond"
+    ],
+    [
+     339,
+     24,
+     "min:bond"
+    ],
+    [
+     340,
+     8,
+     "min:bond"
+    ],
+    [
+     340,
+     24,
+     "min:bond"
+    ],
+    [
+     341,
+     8,
+     "min:bond"
+    ],
+    [
+     341,
+     24,
+     "min:bond"
+    ],
+    [
+     342,
+     8,
+     "min:bond"
+    ],
+    [
+     342,
+     24,
+     "min:bond"
+    ],
+    [
+     343,
+     8,
+     "min:bond"
+    ],
+    [
+     343,
+     24,
+     "min:bond"
+    ],
+    [
+     344,
+     8,
+     "min:bond"
+    ],
+    [
+     344,
+     24,
+     "min:bond"
+    ],
+    [
+     345,
+     24,
+     "min:bond"
+    ],
+    [
+     346,
+     24,
+     "min:bond"
+    ],
+    [
+     347,
+     24,
+     "min:bond"
+    ],
+    [
+     348,
+     24,
+     "min:bond"
+    ],
+    [
+     349,
+     24,
+     "min:bond"
+    ],
+    [
+     350,
+     8,
+     "min:bond"
+    ],
+    [
+     350,
+     24,
+     "min:bond"
+    ],
+    [
+     351,
+     8,
+     "min:bond"
+    ],
+    [
+     351,
+     24,
+     "min:bond"
+    ],
+    [
+     352,
+     8,
+     "min:bond"
+    ],
+    [
+     352,
+     24,
+     "min:bond"
+    ],
+    [
+     353,
+     24,
+     "min:bond"
+    ],
+    [
+     354,
+     8,
+     "min:bond"
+    ],
+    [
+     354,
+     24,
+     "min:bond"
+    ],
+    [
+     355,
+     8,
+     "min:bond"
+    ],
+    [
+     355,
+     24,
+     "min:bond"
+    ],
+    [
+     356,
+     24,
+     "min:bond"
+    ],
+    [
+     357,
+     24,
+     "min:bond"
+    ],
+    [
+     358,
+     24,
+     "min:bond"
+    ],
+    [
+     359,
+     24,
+     "min:bond"
+    ],
+    [
+     360,
+     24,
+     "min:bond"
+    ],
+    [
+     361,
+     24,
+     "min:bond"
+    ],
+    [
+     362,
+     24,
+     "min:bond"
+    ],
+    [
+     363,
+     24,
+     "min:bond"
+    ],
+    [
+     364,
+     24,
+     "min:bond"
+    ]
+   ]
+  },
+  {
+   "sharpe_median": -1.1371806333306615,
+   "bench_sharpe_median": -1.1600171762220632,
+   "sharpe_gap_median": 0.008021560827424112,
+   "ann_return_median": -0.10535630334275714,
+   "bench_ann_return_median": -0.11211564453488121,
+   "ann_vol_median": 0.11774115746328045,
+   "max_drawdown_median": 0.2074288955226118,
+   "bench_max_drawdown_median": 0.22065093133899516,
+   "turnover_median": 0.25649865145731643,
+   "turnover_max": 0.4323989872496126,
+   "cost_bps_median": 3.3734575233088897,
+   "vol_within_cap_frac": 1.0,
+   "tracking_error_median": 0.008054076010615658,
+   "cvar95_daily_median": 0.018748241680384227,
+   "buyhold_sharpe_median": -1.1630077243099517,
+   "one_over_n_sharpe_median": -1.2354191782984199,
+   "withdrawal_shortfalls": 0,
+   "proposals": 1596,
+   "approved_first": 1442,
+   "repaired": 154,
+   "remediated": 110,
+   "no_trade": 0,
+   "pm_fail": 0,
+   "triggers": 1596,
+   "open_unresolved": 0.0,
+   "resubmitted": 216,
+   "gate_checks": 2869,
+   "gate_rejections": 651,
+   "runtime_s": 316.88366410002345,
+   "exec_orders": 21583,
+   "exec_partial": 165,
+   "exec_unfilled": 51,
+   "exec_cancelled": 1703,
+   "exec_limit_capped": 3,
+   "exec_venue_fail": 213,
+   "realized_st_bp_median": -129.33040294073547,
+   "realized_lt_bp_median": -5.497958927442313,
+   "est_tax_bp_median": 0.0,
+   "wash_sales": 1401,
+   "disallowed_bp_median": 79.03600533933385,
+   "active_breaches": 0,
+   "unsuitable_trades": 0,
+   "passive_open_nonexempt": 0,
+   "passive_open_exempt": 0,
+   "unresolved_after_window": 0,
+   "eod_awaiting_nonexempt": 367,
+   "eod_awaiting_exempt": 0,
+   "nonexempt_episode_max_days": 2,
+   "exempt_episodes": 0,
+   "exempt_episode_max_days": 0,
+   "exempt_reasons": {},
+   "risk_budget_active": 0,
+   "prefix_nudge_exempt": 3,
+   "prefix_nudge_max_increase": 5.330847491769042e-06,
+   "risk_budget_exceed_days": 73,
+   "overdrafts": 0,
+   "approval_discrepancies": 0,
+   "fill_structure_violations": 0,
+   "cost_cap_violations": 0,
+   "reconciliation_max_abs_diff": 9.313225746154785e-10,
+   "dividend_reconciliation_max_abs_diff": 0.0,
+   "lot_reconciliation_max_abs_diff": 4.3655745685100555e-11,
+   "n_fills": 21532,
+   "n_batches": 1922,
+   "account_days": 25200,
+   "config": {
+    "seed": 301,
+    "n_accounts": 50,
+    "days": 504,
+    "scenario": "illiquid",
+    "pm": "aware",
+    "gate": true,
+    "signal": "zero",
+    "drift": 0.04,
+    "calendar": 63,
+    "tau": 0.05,
+    "buf": 0.005,
+    "anchor": true,
+    "execution": "next_open",
+    "costs": "impact",
+    "fill_fail": 0.01,
+    "prefix_safe": true,
+    "restricted_liquidation": false,
+    "lots": "hifo",
+    "wave": false,
+    "dup_events": false,
+    "prefix_nudge": true,
+    "prefix_order": true,
+    "resubmit": 5,
+    "dq": null
+   },
+   "ledger_hash": "19faa5e89c9bbcd06ad2ab0a6fbe76d3f1b11b4b945f6a0dbb9b19a22b254081",
+   "wall_s": 339.40933029999724,
+   "peak_mem_mb": 12.512969970703125,
+   "exempt_episode_list": [],
+   "unresolved_list": []
+  },
+  {
+   "sharpe_median": -0.7183771846438978,
+   "bench_sharpe_median": -0.7504230423802107,
+   "sharpe_gap_median": 0.035463368567221376,
+   "ann_return_median": -0.04004661387914349,
+   "bench_ann_return_median": -0.04456400694128093,
+   "ann_vol_median": 0.09237767507078937,
+   "max_drawdown_median": 0.1122492903133917,
+   "bench_max_drawdown_median": 0.12251908133207101,
+   "turnover_median": 0.1714696939286518,
+   "turnover_max": 0.4384809368783663,
+   "cost_bps_median": 2.274900544240742,
+   "vol_within_cap_frac": 1.0,
+   "tracking_error_median": 0.009444749531734204,
+   "cvar95_daily_median": 0.014243613196241194,
+   "buyhold_sharpe_median": -0.7677907323299529,
+   "one_over_n_sharpe_median": -0.8200575357717362,
+   "withdrawal_shortfalls": 0,
+   "proposals": 1513,
+   "approved_first": 1280,
+   "repaired": 233,
+   "remediated": 123,
+   "no_trade": 0,
+   "pm_fail": 0,
+   "triggers": 1513,
+   "open_unresolved": 0.0,
+   "resubmitted": 179,
+   "gate_checks": 3836,
+   "gate_rejections": 1230,
+   "runtime_s": 316.37777370002004,
+   "exec_orders": 18391,
+   "exec_partial": 127,
+   "exec_unfilled": 52,
+   "exec_cancelled": 1303,
+   "exec_limit_capped": 0,
+   "exec_venue_fail": 179,
+   "realized_st_bp_median": -120.68234021306799,
+   "realized_lt_bp_median": -4.769910345139839,
+   "est_tax_bp_median": 0.0,
+   "wash_sales": 1271,
+   "disallowed_bp_median": 24.09724045480395,
+   "active_breaches": 0,
+   "unsuitable_trades": 0,
+   "passive_open_nonexempt": 0,
+   "passive_open_exempt": 0,
+   "unresolved_after_window": 0,
+   "eod_awaiting_nonexempt": 268,
+   "eod_awaiting_exempt": 0,
+   "nonexempt_episode_max_days": 2,
+   "exempt_episodes": 0,
+   "exempt_episode_max_days": 0,
+   "exempt_reasons": {},
+   "risk_budget_active": 0,
+   "prefix_nudge_exempt": 0,
+   "prefix_nudge_max_increase": 0.0,
+   "risk_budget_exceed_days": 43,
+   "overdrafts": 0,
+   "approval_discrepancies": 0,
+   "fill_structure_violations": 0,
+   "cost_cap_violations": 0,
+   "reconciliation_max_abs_diff": 9.313225746154785e-10,
+   "dividend_reconciliation_max_abs_diff": 0.0,
+   "lot_reconciliation_max_abs_diff": 2.9103830456733704e-11,
+   "n_fills": 18339,
+   "n_batches": 1815,
+   "account_days": 25200,
+   "config": {
+    "seed": 301,
+    "n_accounts": 50,
+    "days": 504,
+    "scenario": "ca",
+    "pm": "aware",
+    "gate": true,
+    "signal": "zero",
+    "drift": 0.04,
+    "calendar": 63,
+    "tau": 0.05,
+    "buf": 0.005,
+    "anchor": true,
+    "execution": "next_open",
+    "costs": "impact",
+    "fill_fail": 0.01,
+    "prefix_safe": true,
+    "restricted_liquidation": false,
+    "lots": "hifo",
+    "wave": false,
+    "dup_events": false,
+    "prefix_nudge": true,
+    "prefix_order": true,
+    "resubmit": 5,
+    "dq": null
+   },
+   "ledger_hash": "ebd3e5da4b91903b319752158e42b10431874ab787939635867e9762eb5eafe9",
+   "wall_s": 338.8194475999917,
+   "peak_mem_mb": 12.307921409606934,
+   "exempt_episode_list": [],
+   "unresolved_list": []
+  },
+  {
+   "sharpe_median": -2.088813668681468,
+   "bench_sharpe_median": -2.123984615612444,
+   "sharpe_gap_median": 0.044316484716214855,
+   "ann_return_median": -0.20918114249363678,
+   "bench_ann_return_median": -0.2531856362296564,
+   "ann_vol_median": 0.12215497851478524,
+   "max_drawdown_median": 0.3882200360124374,
+   "bench_max_drawdown_median": 0.45682037293896804,
+   "turnover_median": 0.49721290698569454,
+   "turnover_max": 0.6741759604851157,
+   "cost_bps_median": 4.183345055353074,
+   "vol_within_cap_frac": 0.86,
+   "tracking_error_median": 0.027666476744531134,
+   "cvar95_daily_median": 0.021294671802502656,
+   "buyhold_sharpe_median": -1.9311397601224938,
+   "one_over_n_sharpe_median": -2.16054454003159,
+   "withdrawal_shortfalls": 0,
+   "proposals": 1943,
+   "approved_first": 1189,
+   "repaired": 538,
+   "remediated": 188,
+   "no_trade": 216,
+   "pm_fail": 0,
+   "triggers": 1944,
+   "open_unresolved": 202.0,
+   "resubmitted": 1198,
+   "gate_checks": 14949,
+   "gate_rejections": 10226,
+   "runtime_s": 530.57446850001,
+   "exec_orders": 23521,
+   "exec_partial": 852,
+   "exec_unfilled": 346,
+   "exec_cancelled": 9155,
+   "exec_limit_capped": 1,
+   "exec_venue_fail": 1197,
+   "realized_st_bp_median": -225.51712669375286,
+   "realized_lt_bp_median": -667.8530618764802,
+   "est_tax_bp_median": 0.0,
+   "wash_sales": 1806,
+   "disallowed_bp_median": 144.24060322277666,
+   "active_breaches": 0,
+   "unsuitable_trades": 0,
+   "passive_open_nonexempt": 0,
+   "passive_open_exempt": 0,
+   "unresolved_after_window": 216,
+   "eod_awaiting_nonexempt": 447,
+   "eod_awaiting_exempt": 0,
+   "nonexempt_episode_max_days": 137,
+   "exempt_episodes": 0,
+   "exempt_episode_max_days": 0,
+   "exempt_reasons": {},
+   "risk_budget_active": 0,
+   "prefix_nudge_exempt": 31,
+   "prefix_nudge_max_increase": 1.540272805744536e-05,
+   "risk_budget_exceed_days": 534,
+   "overdrafts": 0,
+   "approval_discrepancies": 0,
+   "fill_structure_violations": 0,
+   "cost_cap_violations": 0,
+   "reconciliation_max_abs_diff": 4.656612873077393e-10,
+   "dividend_reconciliation_max_abs_diff": 0.0,
+   "lot_reconciliation_max_abs_diff": 3.4924596548080444e-10,
+   "n_fills": 23175,
+   "n_batches": 3083,
+   "account_days": 25200,
+   "config": {
+    "seed": 301,
+    "n_accounts": 50,
+    "days": 504,
+    "scenario": "compound",
+    "pm": "aware",
+    "gate": true,
+    "signal": "zero",
+    "drift": 0.04,
+    "calendar": 63,
+    "tau": 0.05,
+    "buf": 0.005,
+    "anchor": true,
+    "execution": "next_open",
+    "costs": "impact",
+    "fill_fail": 0.05,
+    "prefix_safe": true,
+    "restricted_liquidation": false,
+    "lots": "hifo",
+    "wave": true,
+    "dup_events": false,
+    "prefix_nudge": true,
+    "prefix_order": true,
+    "resubmit": 5,
+    "dq": null
+   },
+   "ledger_hash": "5322aeaabfe7da2816f6bac857eaab5929b2571c5f3168568023a5ab7fa290fe",
+   "wall_s": 553.9970229000028,
+   "peak_mem_mb": 15.165138244628906,
+   "exempt_episode_list": [],
+   "unresolved_list": [
+    [
+     146,
+     24,
+     "position_cap:HY"
+    ],
+    [
+     146,
+     24,
+     "max:equity"
+    ],
+    [
+     146,
+     24,
+     "min:bond"
+    ],
+    [
+     147,
+     24,
+     "position_cap:HY"
+    ],
+    [
+     147,
+     24,
+     "max:equity"
+    ],
+    [
+     147,
+     24,
+     "min:bond"
+    ],
+    [
+     148,
+     24,
+     "position_cap:HY"
+    ],
+    [
+     148,
+     24,
+     "max:equity"
+    ],
+    [
+     148,
+     24,
+     "min:bond"
+    ],
+    [
+     149,
+     24,
+     "position_cap:HY"
+    ],
+    [
+     149,
+     24,
+     "max:equity"
+    ],
+    [
+     149,
+     24,
+     "min:bond"
+    ],
+    [
+     150,
+     24,
+     "position_cap:HY"
+    ],
+    [
+     150,
+     24,
+     "max:equity"
+    ],
+    [
+     150,
+     24,
+     "min:bond"
+    ],
+    [
+     151,
+     24,
+     "position_cap:HY"
+    ],
+    [
+     151,
+     24,
+     "max:equity"
+    ],
+    [
+     151,
+     24,
+     "min:bond"
+    ],
+    [
+     152,
+     24,
+     "position_cap:HY"
+    ],
+    [
+     152,
+     24,
+     "max:equity"
+    ],
+    [
+     152,
+     24,
+     "min:bond"
+    ],
+    [
+     270,
+     9,
+     "min:bond"
+    ],
+    [
+     272,
+     9,
+     "min:bond"
+    ],
+    [
+     272,
+     39,
+     "min:bond"
+    ],
+    [
+     273,
+     9,
+     "min:bond"
+    ],
+    [
+     275,
+     9,
+     "min:bond"
+    ],
+    [
+     276,
+     9,
+     "min:bond"
+    ],
+    [
+     277,
+     9,
+     "min:bond"
+    ],
+    [
+     277,
+     39,
+     "min:bond"
+    ],
+    [
+     280,
+     9,
+     "min:bond"
+    ],
+    [
+     280,
+     10,
+     "min:bond"
+    ],
+    [
+     280,
+     39,
+     "min:bond"
+    ],
+    [
+     281,
+     9,
+     "min:bond"
+    ],
+    [
+     281,
+     39,
+     "min:bond"
+    ],
+    [
+     283,
+     2,
+     "min:bond"
+    ],
+    [
+     283,
+     9,
+     "min:bond"
+    ],
+    [
+     283,
+     39,
+     "min:bond"
+    ],
+    [
+     284,
+     2,
+     "min:bond"
+    ],
+    [
+     284,
+     9,
+     "min:bond"
+    ],
+    [
+     284,
+     39,
+     "min:bond"
+    ],
+    [
+     285,
+     9,
+     "min:bond"
+    ],
+    [
+     285,
+     15,
+     "min:bond"
+    ],
+    [
+     285,
+     39,
+     "min:bond"
+    ],
+    [
+     286,
+     39,
+     "min:bond"
+    ],
+    [
+     287,
+     9,
+     "min:bond"
+    ],
+    [
+     287,
+     10,
+     "min:bond"
+    ],
+    [
+     287,
+     15,
+     "min:bond"
+    ],
+    [
+     287,
+     39,
+     "min:bond"
+    ],
+    [
+     288,
+     9,
+     "min:bond"
+    ],
+    [
+     288,
+     10,
+     "min:bond"
+    ]
+   ]
+  },
+  {
+   "sharpe_median": 0.3311346243012758,
+   "bench_sharpe_median": 0.30061456308968537,
+   "sharpe_gap_median": 0.02470929197694077,
+   "ann_return_median": 0.056801052690977016,
+   "bench_ann_return_median": 0.05614961330135215,
+   "ann_vol_median": 0.08262807893221642,
+   "max_drawdown_median": 0.06633330426361794,
+   "bench_max_drawdown_median": 0.06694398306678784,
+   "turnover_median": 0.46876727096957743,
+   "turnover_max": 0.6927411594748957,
+   "cost_bps_median": 3.206564539341571,
+   "vol_within_cap_frac": 1.0,
+   "tracking_error_median": 0.004376600973985502,
+   "cvar95_daily_median": 0.011215385649153824,
+   "buyhold_sharpe_median": 0.25228607043340145,
+   "one_over_n_sharpe_median": 0.2743161979573361,
+   "withdrawal_shortfalls": 0,
+   "proposals": 1519,
+   "approved_first": 1400,
+   "repaired": 119,
+   "remediated": 54,
+   "no_trade": 0,
+   "pm_fail": 0,
+   "triggers": 1519,
+   "open_unresolved": 0.0,
+   "resubmitted": 205,
+   "gate_checks": 2651,
+   "gate_rejections": 488,
+   "runtime_s": 297.86579800001346,
+   "exec_orders": 21060,
+   "exec_partial": 143,
+   "exec_unfilled": 62,
+   "exec_cancelled": 1619,
+   "exec_limit_capped": 0,
+   "exec_venue_fail": 205,
+   "realized_st_bp_median": 35.74704142435194,
+   "realized_lt_bp_median": 46.09547613803705,
+   "est_tax_bp_median": 20.386795500363597,
+   "wash_sales": 1278,
+   "disallowed_bp_median": 16.06761254854035,
+   "active_breaches": 0,
+   "unsuitable_trades": 0,
+   "passive_open_nonexempt": 0,
+   "passive_open_exempt": 0,
+   "unresolved_after_window": 0,
+   "eod_awaiting_nonexempt": 278,
+   "eod_awaiting_exempt": 0,
+   "nonexempt_episode_max_days": 2,
+   "exempt_episodes": 0,
+   "exempt_episode_max_days": 0,
+   "exempt_reasons": {},
+   "risk_budget_active": 0,
+   "prefix_nudge_exempt": 4,
+   "prefix_nudge_max_increase": 1.1357191975869263e-05,
+   "risk_budget_exceed_days": 13,
+   "overdrafts": 0,
+   "approval_discrepancies": 0,
+   "fill_structure_violations": 0,
+   "cost_cap_violations": 0,
+   "reconciliation_max_abs_diff": 9.313225746154785e-10,
+   "dividend_reconciliation_max_abs_diff": 0.0,
+   "lot_reconciliation_max_abs_diff": 2.1827872842550278e-11,
+   "n_fills": 20998,
+   "n_batches": 1778,
+   "account_days": 25200,
+   "config": {
+    "seed": 302,
+    "n_accounts": 50,
+    "days": 504,
+    "scenario": "base",
+    "pm": "aware",
+    "gate": true,
+    "signal": "zero",
+    "drift": 0.04,
+    "calendar": 63,
+    "tau": 0.05,
+    "buf": 0.005,
+    "anchor": true,
+    "execution": "next_open",
+    "costs": "impact",
+    "fill_fail": 0.01,
+    "prefix_safe": true,
+    "restricted_liquidation": false,
+    "lots": "hifo",
+    "wave": true,
+    "dup_events": false,
+    "prefix_nudge": true,
+    "prefix_order": true,
+    "resubmit": 5,
+    "dq": null
+   },
+   "ledger_hash": "72efcdf9663f6c965d8a06a7b0869b30ff83a9f2c108f2f124cddb48da638e3a",
+   "wall_s": 320.9003570000059,
+   "peak_mem_mb": 11.104415893554688,
+   "exempt_episode_list": [],
+   "unresolved_list": []
+  },
+  {
+   "sharpe_median": -0.8541220759947146,
+   "bench_sharpe_median": -0.8271053079060559,
+   "sharpe_gap_median": -0.021168391283809318,
+   "ann_return_median": -0.08585196921613969,
+   "bench_ann_return_median": -0.11330768554307491,
+   "ann_vol_median": 0.12287057779211792,
+   "max_drawdown_median": 0.2134879116137786,
+   "bench_max_drawdown_median": 0.28104467141643114,
+   "turnover_median": 0.2478254033931787,
+   "turnover_max": 0.5578542217980792,
+   "cost_bps_median": 2.8005584596436988,
+   "vol_within_cap_frac": 1.0,
+   "tracking_error_median": 0.03862262727875705,
+   "cvar95_daily_median": 0.017257458670147795,
+   "buyhold_sharpe_median": -1.005523095197801,
+   "one_over_n_sharpe_median": -0.8843929657848205,
+   "withdrawal_shortfalls": 0,
+   "proposals": 3143,
+   "approved_first": 1042,
+   "repaired": 2098,
+   "remediated": 1115,
+   "no_trade": 3,
+   "pm_fail": 0,
+   "triggers": 3148,
+   "open_unresolved": 121.0,
+   "resubmitted": 365,
+   "gate_checks": 26647,
+   "gate_rejections": 16085,
+   "runtime_s": 1258.3275456999836,
+   "exec_orders": 34667,
+   "exec_partial": 265,
+   "exec_unfilled": 100,
+   "exec_cancelled": 2548,
+   "exec_limit_capped": 0,
+   "exec_venue_fail": 365,
+   "realized_st_bp_median": -302.54089427812625,
+   "realized_lt_bp_median": -25.93867665962802,
+   "est_tax_bp_median": 0.0,
+   "wash_sales": 5055,
+   "disallowed_bp_median": 288.9576432269385,
+   "active_breaches": 0,
+   "unsuitable_trades": 0,
+   "passive_open_nonexempt": 0,
+   "passive_open_exempt": 0,
+   "unresolved_after_window": 671,
+   "eod_awaiting_nonexempt": 1972,
+   "eod_awaiting_exempt": 17,
+   "nonexempt_episode_max_days": 70,
+   "exempt_episodes": 3,
+   "exempt_episode_max_days": 13,
+   "exempt_reasons": {
+    "halted": 2,
+    "firm restricted list": 1
+   },
+   "risk_budget_active": 0,
+   "prefix_nudge_exempt": 3,
+   "prefix_nudge_max_increase": 2.103800815889123e-06,
+   "risk_budget_exceed_days": 226,
+   "overdrafts": 0,
+   "approval_discrepancies": 0,
+   "fill_structure_violations": 0,
+   "cost_cap_violations": 0,
+   "reconciliation_max_abs_diff": 2.3283064365386963e-10,
+   "dividend_reconciliation_max_abs_diff": 0.0,
+   "lot_reconciliation_max_abs_diff": 8.731149137020111e-11,
+   "n_fills": 34567,
+   "n_batches": 4619,
+   "account_days": 25200,
+   "config": {
+    "seed": 302,
+    "n_accounts": 50,
+    "days": 504,
+    "scenario": "bear",
+    "pm": "aware",
+    "gate": true,
+    "signal": "zero",
+    "drift": 0.04,
+    "calendar": 63,
+    "tau": 0.05,
+    "buf": 0.005,
+    "anchor": true,
+    "execution": "next_open",
+    "costs": "impact",
+    "fill_fail": 0.01,
+    "prefix_safe": true,
+    "restricted_liquidation": false,
+    "lots": "hifo",
+    "wave": false,
+    "dup_events": false,
+    "prefix_nudge": true,
+    "prefix_order": true,
+    "resubmit": 5,
+    "dq": null
+   },
+   "ledger_hash": "e86133d33c03a15c313b57d7242debef63dfaefae9c63caea6384f999fbb39c7",
+   "wall_s": 1279.2667891999881,
+   "peak_mem_mb": 17.742826461791992,
+   "exempt_episode_list": [
+    [
+     48,
+     "position_cap:TECH_A",
+     191,
+     193,
+     "halted"
+    ],
+    [
+     12,
+     "position_cap:ENGY_B",
+     294,
+     294,
+     "halted"
+    ],
+    [
+     24,
+     "position_cap:TECH_A",
+     417,
+     429,
+     "firm restricted list"
+    ]
+   ],
+   "unresolved_list": [
+    [
+     68,
+     6,
+     "position_cap:ENGY_A"
+    ],
+    [
+     68,
+     6,
+     "position_cap:ENGY_B"
+    ],
+    [
+     68,
+     6,
+     "min:equity"
+    ],
+    [
+     69,
+     6,
+     "position_cap:ENGY_A"
+    ],
+    [
+     69,
+     6,
+     "position_cap:ENGY_B"
+    ],
+    [
+     69,
+     6,
+     "min:equity"
+    ],
+    [
+     70,
+     6,
+     "position_cap:ENGY_A"
+    ],
+    [
+     70,
+     6,
+     "position_cap:ENGY_B"
+    ],
+    [
+     70,
+     6,
+     "min:equity"
+    ],
+    [
+     71,
+     6,
+     "position_cap:ENGY_A"
+    ],
+    [
+     71,
+     6,
+     "position_cap:ENGY_B"
+    ],
+    [
+     71,
+     6,
+     "min:equity"
+    ],
+    [
+     72,
+     6,
+     "position_cap:ENGY_A"
+    ],
+    [
+     72,
+     6,
+     "position_cap:ENGY_B"
+    ],
+    [
+     72,
+     6,
+     "min:equity"
+    ],
+    [
+     73,
+     6,
+     "position_cap:ENGY_A"
+    ],
+    [
+     73,
+     6,
+     "position_cap:ENGY_B"
+    ],
+    [
+     73,
+     6,
+     "min:equity"
+    ],
+    [
+     74,
+     6,
+     "position_cap:ENGY_A"
+    ],
+    [
+     74,
+     6,
+     "position_cap:ENGY_B"
+    ],
+    [
+     74,
+     6,
+     "min:equity"
+    ],
+    [
+     75,
+     6,
+     "position_cap:ENGY_A"
+    ],
+    [
+     75,
+     6,
+     "position_cap:ENGY_B"
+    ],
+    [
+     75,
+     6,
+     "min:equity"
+    ],
+    [
+     76,
+     6,
+     "position_cap:ENGY_A"
+    ],
+    [
+     76,
+     6,
+     "position_cap:ENGY_B"
+    ],
+    [
+     76,
+     6,
+     "min:equity"
+    ],
+    [
+     77,
+     6,
+     "position_cap:ENGY_A"
+    ],
+    [
+     77,
+     6,
+     "position_cap:ENGY_B"
+    ],
+    [
+     77,
+     6,
+     "min:equity"
+    ],
+    [
+     78,
+     6,
+     "position_cap:ENGY_A"
+    ],
+    [
+     78,
+     6,
+     "position_cap:ENGY_B"
+    ],
+    [
+     78,
+     6,
+     "min:equity"
+    ],
+    [
+     79,
+     6,
+     "position_cap:ENGY_A"
+    ],
+    [
+     79,
+     6,
+     "position_cap:ENGY_B"
+    ],
+    [
+     79,
+     6,
+     "min:equity"
+    ],
+    [
+     80,
+     6,
+     "position_cap:ENGY_A"
+    ],
+    [
+     80,
+     6,
+     "position_cap:ENGY_B"
+    ],
+    [
+     80,
+     6,
+     "min:equity"
+    ],
+    [
+     81,
+     6,
+     "position_cap:ENGY_A"
+    ],
+    [
+     81,
+     6,
+     "position_cap:ENGY_B"
+    ],
+    [
+     81,
+     6,
+     "min:equity"
+    ],
+    [
+     82,
+     6,
+     "position_cap:ENGY_A"
+    ],
+    [
+     82,
+     6,
+     "position_cap:ENGY_B"
+    ],
+    [
+     82,
+     6,
+     "min:equity"
+    ],
+    [
+     83,
+     6,
+     "position_cap:ENGY_A"
+    ],
+    [
+     83,
+     6,
+     "position_cap:ENGY_B"
+    ],
+    [
+     83,
+     6,
+     "min:equity"
+    ],
+    [
+     84,
+     6,
+     "position_cap:ENGY_A"
+    ],
+    [
+     84,
+     6,
+     "position_cap:ENGY_B"
+    ]
+   ]
+  },
+  {
+   "sharpe_median": 0.4021249506721879,
+   "bench_sharpe_median": 0.4028537953835775,
+   "sharpe_gap_median": 0.048382902594644006,
+   "ann_return_median": 0.07082008848544485,
+   "bench_ann_return_median": 0.07042736284974427,
+   "ann_vol_median": 0.10559373246781613,
+   "max_drawdown_median": 0.0899127776224124,
+   "bench_max_drawdown_median": 0.09228604229712817,
+   "turnover_median": 0.31796949742970737,
+   "turnover_max": 0.6202215186904417,
+   "cost_bps_median": 2.939125333608664,
+   "vol_within_cap_frac": 1.0,
+   "tracking_error_median": 0.010856679697001891,
+   "cvar95_daily_median": 0.013888521310214706,
+   "buyhold_sharpe_median": 0.2533378204606224,
+   "one_over_n_sharpe_median": 0.5287003519148747,
+   "withdrawal_shortfalls": 0,
+   "proposals": 1724,
+   "approved_first": 1104,
+   "repaired": 617,
+   "remediated": 318,
+   "no_trade": 3,
+   "pm_fail": 0,
+   "triggers": 1731,
+   "open_unresolved": 1.0,
+   "resubmitted": 208,
+   "gate_checks": 7923,
+   "gate_rejections": 3555,
+   "runtime_s": 418.7775423999992,
+   "exec_orders": 20721,
+   "exec_partial": 139,
+   "exec_unfilled": 69,
+   "exec_cancelled": 1446,
+   "exec_limit_capped": 0,
+   "exec_venue_fail": 208,
+   "realized_st_bp_median": 77.90863200242816,
+   "realized_lt_bp_median": 26.498173403651798,
+   "est_tax_bp_median": 33.02773555161208,
+   "wash_sales": 1402,
+   "disallowed_bp_median": 27.804410468249163,
+   "active_breaches": 0,
+   "unsuitable_trades": 0,
+   "passive_open_nonexempt": 0,
+   "passive_open_exempt": 0,
+   "unresolved_after_window": 1,
+   "eod_awaiting_nonexempt": 172,
+   "eod_awaiting_exempt": 0,
+   "nonexempt_episode_max_days": 2,
+   "exempt_episodes": 0,
+   "exempt_episode_max_days": 0,
+   "exempt_reasons": {},
+   "risk_budget_active": 0,
+   "prefix_nudge_exempt": 1,
+   "prefix_nudge_max_increase": 1.5637282918534723e-07,
+   "risk_budget_exceed_days": 342,
+   "overdrafts": 0,
+   "approval_discrepancies": 0,
+   "fill_structure_violations": 0,
+   "cost_cap_violations": 0,
+   "reconciliation_max_abs_diff": 9.313225746154785e-10,
+   "dividend_reconciliation_max_abs_diff": 0.0,
+   "lot_reconciliation_max_abs_diff": 4.3655745685100555e-11,
+   "n_fills": 20652,
+   "n_batches": 2237,
+   "account_days": 25200,
+   "config": {
+    "seed": 302,
+    "n_accounts": 50,
+    "days": 504,
+    "scenario": "gap",
+    "pm": "aware",
+    "gate": true,
+    "signal": "zero",
+    "drift": 0.04,
+    "calendar": 63,
+    "tau": 0.05,
+    "buf": 0.005,
+    "anchor": true,
+    "execution": "next_open",
+    "costs": "impact",
+    "fill_fail": 0.01,
+    "prefix_safe": true,
+    "restricted_liquidation": false,
+    "lots": "hifo",
+    "wave": false,
+    "dup_events": false,
+    "prefix_nudge": true,
+    "prefix_order": true,
+    "resubmit": 5,
+    "dq": null
+   },
+   "ledger_hash": "b2e31a8e68723a889d977a771b5dd2531da5654e9e3a5413d8a0dcc28b7f65a9",
+   "wall_s": 441.2768825000094,
+   "peak_mem_mb": 11.941950798034668,
+   "exempt_episode_list": [],
+   "unresolved_list": [
+    [
+     391,
+     12,
+     "min:bond"
+    ]
+   ]
+  },
+  {
+   "sharpe_median": -0.7212099505069411,
+   "bench_sharpe_median": -0.6962165211302629,
+   "sharpe_gap_median": -0.02659576973136224,
+   "ann_return_median": -0.0919003330275448,
+   "bench_ann_return_median": -0.08883200824515114,
+   "ann_vol_median": 0.13933918016209018,
+   "max_drawdown_median": 0.2402495035621291,
+   "bench_max_drawdown_median": 0.25557204464659267,
+   "turnover_median": 0.32557465271043223,
+   "turnover_max": 0.562124985493747,
+   "cost_bps_median": 4.028033746180216,
+   "vol_within_cap_frac": 0.68,
+   "tracking_error_median": 0.02381043565319732,
+   "cvar95_daily_median": 0.020558231441784633,
+   "buyhold_sharpe_median": -0.8394412207911682,
+   "one_over_n_sharpe_median": -0.7496700005658152,
+   "withdrawal_shortfalls": 0,
+   "proposals": 2054,
+   "approved_first": 1672,
+   "repaired": 375,
+   "remediated": 199,
+   "no_trade": 7,
+   "pm_fail": 0,
+   "triggers": 2055,
+   "open_unresolved": 1.0,
+   "resubmitted": 292,
+   "gate_checks": 5965,
+   "gate_rejections": 2218,
+   "runtime_s": 444.32787050001207,
+   "exec_orders": 27228,
+   "exec_partial": 206,
+   "exec_unfilled": 87,
+   "exec_cancelled": 2463,
+   "exec_limit_capped": 7,
+   "exec_venue_fail": 286,
+   "realized_st_bp_median": -421.45777350848743,
+   "realized_lt_bp_median": -15.490119217590715,
+   "est_tax_bp_median": 0.0,
+   "wash_sales": 2657,
+   "disallowed_bp_median": 277.743745323753,
+   "active_breaches": 0,
+   "unsuitable_trades": 0,
+   "passive_open_nonexempt": 0,
+   "passive_open_exempt": 0,
+   "unresolved_after_window": 11,
+   "eod_awaiting_nonexempt": 475,
+   "eod_awaiting_exempt": 138,
+   "nonexempt_episode_max_days": 5,
+   "exempt_episodes": 4,
+   "exempt_episode_max_days": 118,
+   "exempt_reasons": {
+    "halted": 1,
+    "firm restricted list": 3
+   },
+   "risk_budget_active": 0,
+   "prefix_nudge_exempt": 8,
+   "prefix_nudge_max_increase": 2.768572489098009e-06,
+   "risk_budget_exceed_days": 285,
+   "overdrafts": 0,
+   "approval_discrepancies": 0,
+   "fill_structure_violations": 0,
+   "cost_cap_violations": 0,
+   "reconciliation_max_abs_diff": 9.313225746154785e-10,
+   "dividend_reconciliation_max_abs_diff": 0.0,
+   "lot_reconciliation_max_abs_diff": 8.36735125631094e-11,
+   "n_fills": 27141,
+   "n_batches": 2538,
+   "account_days": 25200,
+   "config": {
+    "seed": 302,
+    "n_accounts": 50,
+    "days": 504,
+    "scenario": "illiquid",
+    "pm": "aware",
+    "gate": true,
+    "signal": "zero",
+    "drift": 0.04,
+    "calendar": 63,
+    "tau": 0.05,
+    "buf": 0.005,
+    "anchor": true,
+    "execution": "next_open",
+    "costs": "impact",
+    "fill_fail": 0.01,
+    "prefix_safe": true,
+    "restricted_liquidation": false,
+    "lots": "hifo",
+    "wave": false,
+    "dup_events": false,
+    "prefix_nudge": true,
+    "prefix_order": true,
+    "resubmit": 5,
+    "dq": null
+   },
+   "ledger_hash": "9cd4463a0869b5b15cb10158ba000967cb2133a5f2a3c8cb1e546d171b1ef7bb",
+   "wall_s": 468.489200800017,
+   "peak_mem_mb": 13.675665855407715,
+   "exempt_episode_list": [
+    [
+     12,
+     "position_cap:ENGY_B",
+     294,
+     294,
+     "halted"
+    ],
+    [
+     12,
+     "position_cap:FIN_B",
+     294,
+     299,
+     "firm restricted list"
+    ],
+    [
+     48,
+     "position_cap:FIN_B",
+     182,
+     299,
+     "firm restricted list"
+    ],
+    [
+     24,
+     "position_cap:TECH_A",
+     417,
+     429,
+     "firm restricted list"
+    ]
+   ],
+   "unresolved_list": [
+    [
+     295,
+     12,
+     "position_cap:TECH_A"
+    ],
+    [
+     295,
+     12,
+     "position_cap:TECH_B"
+    ],
+    [
+     295,
+     12,
+     "position_cap:HLTH_B"
+    ],
+    [
+     295,
+     12,
+     "position_cap:ENGY_A"
+    ],
+    [
+     295,
+     12,
+     "position_cap:ENGY_B"
+    ],
+    [
+     295,
+     12,
+     "position_cap:CRSH_A"
+    ],
+    [
+     295,
+     12,
+     "position_cap:EM_EQ"
+    ],
+    [
+     295,
+     12,
+     "position_cap:REIT"
+    ],
+    [
+     295,
+     12,
+     "position_cap:HY"
+    ],
+    [
+     295,
+     12,
+     "max:equity"
+    ],
+    [
+     295,
+     12,
+     "min:bond"
+    ]
+   ]
+  },
+  {
+   "sharpe_median": 0.3340793571005676,
+   "bench_sharpe_median": 0.30061456308968537,
+   "sharpe_gap_median": 0.02531053878640993,
+   "ann_return_median": 0.056881619446353615,
+   "bench_ann_return_median": 0.05614961330135215,
+   "ann_vol_median": 0.08260062474508954,
+   "max_drawdown_median": 0.06630620515058394,
+   "bench_max_drawdown_median": 0.06694398306678784,
+   "turnover_median": 0.19394690003236395,
+   "turnover_max": 0.427295424050775,
+   "cost_bps_median": 2.3458056867436183,
+   "vol_within_cap_frac": 1.0,
+   "tracking_error_median": 0.004026731177742108,
+   "cvar95_daily_median": 0.011235733380215523,
+   "buyhold_sharpe_median": 0.25228607043340145,
+   "one_over_n_sharpe_median": 0.2743161979573361,
+   "withdrawal_shortfalls": 0,
+   "proposals": 1401,
+   "approved_first": 1271,
+   "repaired": 130,
+   "remediated": 57,
+   "no_trade": 0,
+   "pm_fail": 0,
+   "triggers": 1401,
+   "open_unresolved": 0.0,
+   "resubmitted": 184,
+   "gate_checks": 2590,
+   "gate_rejections": 505,
+   "runtime_s": 288.3106519000139,
+   "exec_orders": 19273,
+   "exec_partial": 119,
+   "exec_unfilled": 65,
+   "exec_cancelled": 1589,
+   "exec_limit_capped": 0,
+   "exec_venue_fail": 184,
+   "realized_st_bp_median": 9.271852906206375,
+   "realized_lt_bp_median": 11.559122056139387,
+   "est_tax_bp_median": 5.1557109520708995,
+   "wash_sales": 1407,
+   "disallowed_bp_median": 15.029639925984046,
+   "active_breaches": 0,
+   "unsuitable_trades": 0,
+   "passive_open_nonexempt": 0,
+   "passive_open_exempt": 0,
+   "unresolved_after_window": 0,
+   "eod_awaiting_nonexempt": 247,
+   "eod_awaiting_exempt": 0,
+   "nonexempt_episode_max_days": 2,
+   "exempt_episodes": 0,
+   "exempt_episode_max_days": 0,
+   "exempt_reasons": {},
+   "risk_budget_active": 0,
+   "prefix_nudge_exempt": 1,
+   "prefix_nudge_max_increase": 1.560048610294018e-07,
+   "risk_budget_exceed_days": 13,
+   "overdrafts": 0,
+   "approval_discrepancies": 0,
+   "fill_structure_violations": 0,
+   "cost_cap_violations": 0,
+   "reconciliation_max_abs_diff": 9.313225746154785e-10,
+   "dividend_reconciliation_max_abs_diff": 0.0,
+   "lot_reconciliation_max_abs_diff": 1.4551915228366852e-11,
+   "n_fills": 19208,
+   "n_batches": 1642,
+   "account_days": 25200,
+   "config": {
+    "seed": 302,
+    "n_accounts": 50,
+    "days": 504,
+    "scenario": "ca",
+    "pm": "aware",
+    "gate": true,
+    "signal": "zero",
+    "drift": 0.04,
+    "calendar": 63,
+    "tau": 0.05,
+    "buf": 0.005,
+    "anchor": true,
+    "execution": "next_open",
+    "costs": "impact",
+    "fill_fail": 0.01,
+    "prefix_safe": true,
+    "restricted_liquidation": false,
+    "lots": "hifo",
+    "wave": false,
+    "dup_events": false,
+    "prefix_nudge": true,
+    "prefix_order": true,
+    "resubmit": 5,
+    "dq": null
+   },
+   "ledger_hash": "2084be0c6a7c02ff9e1d0d383669f1971c456f8160201b827776dfe86185fdf7",
+   "wall_s": 310.8571085000003,
+   "peak_mem_mb": 11.409503936767578,
+   "exempt_episode_list": [],
+   "unresolved_list": []
+  },
+  {
+   "sharpe_median": -0.5316715962384266,
+   "bench_sharpe_median": -0.5133754524970705,
+   "sharpe_gap_median": -8.327785300649149e-05,
+   "ann_return_median": -0.04539115667792015,
+   "bench_ann_return_median": -0.06981615683885661,
+   "ann_vol_median": 0.12424230618432298,
+   "max_drawdown_median": 0.168481336658114,
+   "bench_max_drawdown_median": 0.2292452224407714,
+   "turnover_median": 0.5666968197178528,
+   "turnover_max": 0.7398735401874132,
+   "cost_bps_median": 4.425306142810968,
+   "vol_within_cap_frac": 1.0,
+   "tracking_error_median": 0.05480650134265731,
+   "cvar95_daily_median": 0.017655877282850202,
+   "buyhold_sharpe_median": -0.6489074766915122,
+   "one_over_n_sharpe_median": -0.5525442450502587,
+   "withdrawal_shortfalls": 0,
+   "proposals": 3329,
+   "approved_first": 896,
+   "repaired": 2394,
+   "remediated": 1103,
+   "no_trade": 39,
+   "pm_fail": 0,
+   "triggers": 3332,
+   "open_unresolved": 16.0,
+   "resubmitted": 2052,
+   "gate_checks": 31157,
+   "gate_rejections": 17254,
+   "runtime_s": 1328.0324274000013,
+   "exec_orders": 39191,
+   "exec_partial": 1374,
+   "exec_unfilled": 679,
+   "exec_cancelled": 13477,
+   "exec_limit_capped": 7,
+   "exec_venue_fail": 2046,
+   "realized_st_bp_median": -436.74095335488585,
+   "realized_lt_bp_median": -176.5719180321284,
+   "est_tax_bp_median": 0.0,
+   "wash_sales": 5180,
+   "disallowed_bp_median": 359.1358801861349,
+   "active_breaches": 0,
+   "unsuitable_trades": 0,
+   "passive_open_nonexempt": 0,
+   "passive_open_exempt": 0,
+   "unresolved_after_window": 16,
+   "eod_awaiting_nonexempt": 1054,
+   "eod_awaiting_exempt": 13,
+   "nonexempt_episode_max_days": 9,
+   "exempt_episodes": 1,
+   "exempt_episode_max_days": 13,
+   "exempt_reasons": {
+    "firm restricted list": 1
+   },
+   "risk_budget_active": 0,
+   "prefix_nudge_exempt": 25,
+   "prefix_nudge_max_increase": 1.1248153709675357e-05,
+   "risk_budget_exceed_days": 532,
+   "overdrafts": 0,
+   "approval_discrepancies": 0,
+   "fill_structure_violations": 0,
+   "cost_cap_violations": 0,
+   "reconciliation_max_abs_diff": 9.313225746154785e-10,
+   "dividend_reconciliation_max_abs_diff": 0.0,
+   "lot_reconciliation_max_abs_diff": 2.0372681319713593e-10,
+   "n_fills": 38512,
+   "n_batches": 6397,
+   "account_days": 25200,
+   "config": {
+    "seed": 302,
+    "n_accounts": 50,
+    "days": 504,
+    "scenario": "compound",
+    "pm": "aware",
+    "gate": true,
+    "signal": "zero",
+    "drift": 0.04,
+    "calendar": 63,
+    "tau": 0.05,
+    "buf": 0.005,
+    "anchor": true,
+    "execution": "next_open",
+    "costs": "impact",
+    "fill_fail": 0.05,
+    "prefix_safe": true,
+    "restricted_liquidation": false,
+    "lots": "hifo",
+    "wave": true,
+    "dup_events": false,
+    "prefix_nudge": true,
+    "prefix_order": true,
+    "resubmit": 5,
+    "dq": null
+   },
+   "ledger_hash": "409d5055b54a618d2ad854dcd5bdd4df2b373d12efe8e7f8411d565ff2e73d4e",
+   "wall_s": 1346.2379925000132,
+   "peak_mem_mb": 21.42460536956787,
+   "exempt_episode_list": [
+    [
+     24,
+     "position_cap:TECH_A",
+     417,
+     429,
+     "firm restricted list"
+    ]
+   ],
+   "unresolved_list": [
+    [
+     101,
+     22,
+     "min:equity"
+    ],
+    [
+     102,
+     22,
+     "min:equity"
+    ],
+    [
+     103,
+     22,
+     "min:equity"
+    ],
+    [
+     487,
+     33,
+     "min:bond"
+    ],
+    [
+     496,
+     36,
+     "min:bond"
+    ],
+    [
+     497,
+     33,
+     "min:bond"
+    ],
+    [
+     497,
+     36,
+     "min:bond"
+    ],
+    [
+     498,
+     33,
+     "min:bond"
+    ],
+    [
+     498,
+     36,
+     "min:bond"
+    ],
+    [
+     499,
+     33,
+     "min:bond"
+    ],
+    [
+     499,
+     36,
+     "min:bond"
+    ],
+    [
+     500,
+     33,
+     "min:bond"
+    ],
+    [
+     500,
+     36,
+     "min:bond"
+    ],
+    [
+     501,
+     36,
+     "min:bond"
+    ],
+    [
+     502,
+     36,
+     "min:bond"
+    ],
+    [
+     503,
+     36,
+     "min:bond"
+    ]
+   ]
+  },
+  {
+   "sharpe_median": -0.3727989069503392,
+   "bench_sharpe_median": -0.3451786161686661,
+   "sharpe_gap_median": -0.03527024431280418,
+   "ann_return_median": -0.03161501257964722,
+   "bench_ann_return_median": -0.029462134899244874,
+   "ann_vol_median": 0.13716228184227802,
+   "max_drawdown_median": 0.257220670507201,
+   "bench_max_drawdown_median": 0.26336177717277687,
+   "turnover_median": 0.47209373430312185,
+   "turnover_max": 0.7392335668651064,
+   "cost_bps_median": 3.4466473359240486,
+   "vol_within_cap_frac": 1.0,
+   "tracking_error_median": 0.007827804461806696,
+   "cvar95_daily_median": 0.022193299112830953,
+   "buyhold_sharpe_median": -0.37199922349631065,
+   "one_over_n_sharpe_median": -0.4809650951886158,
+   "withdrawal_shortfalls": 0,
+   "proposals": 1557,
+   "approved_first": 1381,
+   "repaired": 176,
+   "remediated": 82,
+   "no_trade": 0,
+   "pm_fail": 0,
+   "triggers": 1557,
+   "open_unresolved": 0.0,
+   "resubmitted": 206,
+   "gate_checks": 3057,
+   "gate_rejections": 765,
+   "runtime_s": 333.16803950001486,
+   "exec_orders": 22273,
+   "exec_partial": 153,
+   "exec_unfilled": 53,
+   "exec_cancelled": 1562,
+   "exec_limit_capped": 0,
+   "exec_venue_fail": 206,
+   "realized_st_bp_median": -301.0453906786113,
+   "realized_lt_bp_median": -163.58302367875496,
+   "est_tax_bp_median": 0.0,
+   "wash_sales": 1558,
+   "disallowed_bp_median": 66.96140814900598,
+   "active_breaches": 0,
+   "unsuitable_trades": 0,
+   "passive_open_nonexempt": 0,
+   "passive_open_exempt": 0,
+   "unresolved_after_window": 0,
+   "eod_awaiting_nonexempt": 294,
+   "eod_awaiting_exempt": 0,
+   "nonexempt_episode_max_days": 2,
+   "exempt_episodes": 0,
+   "exempt_episode_max_days": 0,
+   "exempt_reasons": {},
+   "risk_budget_active": 0,
+   "prefix_nudge_exempt": 13,
+   "prefix_nudge_max_increase": 4.359394165281971e-05,
+   "risk_budget_exceed_days": 19,
+   "overdrafts": 0,
+   "approval_discrepancies": 0,
+   "fill_structure_violations": 0,
+   "cost_cap_violations": 0,
+   "reconciliation_max_abs_diff": 9.313225746154785e-10,
+   "dividend_reconciliation_max_abs_diff": 0.0,
+   "lot_reconciliation_max_abs_diff": 1.1641532182693481e-10,
+   "n_fills": 22220,
+   "n_batches": 1845,
+   "account_days": 25200,
+   "config": {
+    "seed": 303,
+    "n_accounts": 50,
+    "days": 504,
+    "scenario": "base",
+    "pm": "aware",
+    "gate": true,
+    "signal": "zero",
+    "drift": 0.04,
+    "calendar": 63,
+    "tau": 0.05,
+    "buf": 0.005,
+    "anchor": true,
+    "execution": "next_open",
+    "costs": "impact",
+    "fill_fail": 0.01,
+    "prefix_safe": true,
+    "restricted_liquidation": false,
+    "lots": "hifo",
+    "wave": true,
+    "dup_events": false,
+    "prefix_nudge": true,
+    "prefix_order": true,
+    "resubmit": 5,
+    "dq": null
+   },
+   "ledger_hash": "f39520e614ffceb42474ddbf56d010197699aebe0c30c2f0aa460c87b2bb74ea",
+   "wall_s": 355.8752791000006,
+   "peak_mem_mb": 11.568114280700684,
+   "exempt_episode_list": [],
+   "unresolved_list": []
+  },
+  {
+   "sharpe_median": -0.8679494264116567,
+   "bench_sharpe_median": -0.707004915586372,
+   "sharpe_gap_median": -0.1900745135192472,
+   "ann_return_median": -0.1342532980291683,
+   "bench_ann_return_median": -0.13734894025938504,
+   "ann_vol_median": 0.1857014959772582,
+   "max_drawdown_median": 0.4230366557114091,
+   "bench_max_drawdown_median": 0.45989076225527403,
+   "turnover_median": 0.4736458731186472,
+   "turnover_max": 0.6007423405386153,
+   "cost_bps_median": 3.9024491175948217,
+   "vol_within_cap_frac": 0.28,
+   "tracking_error_median": 0.05383918804729393,
+   "cvar95_daily_median": 0.03014242061440563,
+   "buyhold_sharpe_median": -0.8162807906848861,
+   "one_over_n_sharpe_median": -0.8331485064867561,
+   "withdrawal_shortfalls": 0,
+   "proposals": 2627,
+   "approved_first": 1209,
+   "repaired": 1360,
+   "remediated": 451,
+   "no_trade": 58,
+   "pm_fail": 0,
+   "triggers": 2630,
+   "open_unresolved": 59.0,
+   "resubmitted": 320,
+   "gate_checks": 20172,
+   "gate_rejections": 11937,
+   "runtime_s": 1174.3884633999842,
+   "exec_orders": 31813,
+   "exec_partial": 249,
+   "exec_unfilled": 71,
+   "exec_cancelled": 2257,
+   "exec_limit_capped": 0,
+   "exec_venue_fail": 320,
+   "realized_st_bp_median": -480.2822113895903,
+   "realized_lt_bp_median": -1002.4862331778925,
+   "est_tax_bp_median": 0.0,
+   "wash_sales": 2467,
+   "disallowed_bp_median": 337.3779949417203,
+   "active_breaches": 0,
+   "unsuitable_trades": 0,
+   "passive_open_nonexempt": 0,
+   "passive_open_exempt": 0,
+   "unresolved_after_window": 60,
+   "eod_awaiting_nonexempt": 953,
+   "eod_awaiting_exempt": 0,
+   "nonexempt_episode_max_days": 12,
+   "exempt_episodes": 0,
+   "exempt_episode_max_days": 0,
+   "exempt_reasons": {},
+   "risk_budget_active": 0,
+   "prefix_nudge_exempt": 0,
+   "prefix_nudge_max_increase": 0.0,
+   "risk_budget_exceed_days": 589,
+   "overdrafts": 0,
+   "approval_discrepancies": 0,
+   "fill_structure_violations": 0,
+   "cost_cap_violations": 0,
+   "reconciliation_max_abs_diff": 9.313225746154785e-10,
+   "dividend_reconciliation_max_abs_diff": 0.0,
+   "lot_reconciliation_max_abs_diff": 6.984919309616089e-10,
+   "n_fills": 31742,
+   "n_batches": 3332,
+   "account_days": 25200,
+   "config": {
+    "seed": 303,
+    "n_accounts": 50,
+    "days": 504,
+    "scenario": "bear",
+    "pm": "aware",
+    "gate": true,
+    "signal": "zero",
+    "drift": 0.04,
+    "calendar": 63,
+    "tau": 0.05,
+    "buf": 0.005,
+    "anchor": true,
+    "execution": "next_open",
+    "costs": "impact",
+    "fill_fail": 0.01,
+    "prefix_safe": true,
+    "restricted_liquidation": false,
+    "lots": "hifo",
+    "wave": false,
+    "dup_events": false,
+    "prefix_nudge": true,
+    "prefix_order": true,
+    "resubmit": 5,
+    "dq": null
+   },
+   "ledger_hash": "1bd1ef04b534fc33f4af99375a09743cc07fdc78dcc8bb9dcd7c0ec4c745e497",
+   "wall_s": 1187.2059756999952,
+   "peak_mem_mb": 16.83074951171875,
+   "exempt_episode_list": [],
+   "unresolved_list": [
+    [
+     350,
+     39,
+     "min:bond"
+    ],
+    [
+     351,
+     39,
+     "min:bond"
+    ],
+    [
+     352,
+     39,
+     "min:bond"
+    ],
+    [
+     449,
+     14,
+     "min:equity"
+    ],
+    [
+     450,
+     14,
+     "min:equity"
+    ],
+    [
+     451,
+     14,
+     "min:equity"
+    ],
+    [
+     452,
+     14,
+     "min:equity"
+    ],
+    [
+     453,
+     14,
+     "min:equity"
+    ],
+    [
+     454,
+     14,
+     "min:equity"
+    ],
+    [
+     455,
+     14,
+     "min:equity"
+    ],
+    [
+     456,
+     14,
+     "min:equity"
+    ],
+    [
+     457,
+     14,
+     "min:equity"
+    ],
+    [
+     458,
+     14,
+     "min:equity"
+    ],
+    [
+     459,
+     14,
+     "min:equity"
+    ],
+    [
+     471,
+     3,
+     "min:equity"
+    ],
+    [
+     475,
+     3,
+     "min:equity"
+    ],
+    [
+     476,
+     3,
+     "min:equity"
+    ],
+    [
+     476,
+     7,
+     "min:equity"
+    ],
+    [
+     477,
+     3,
+     "min:equity"
+    ],
+    [
+     478,
+     3,
+     "position_cap:UTIL_A"
+    ],
+    [
+     478,
+     3,
+     "min:equity"
+    ],
+    [
+     482,
+     3,
+     "min:equity"
+    ],
+    [
+     482,
+     4,
+     "min:equity"
+    ],
+    [
+     482,
+     7,
+     "min:equity"
+    ],
+    [
+     483,
+     3,
+     "min:equity"
+    ],
+    [
+     483,
+     4,
+     "min:equity"
+    ],
+    [
+     483,
+     7,
+     "min:equity"
+    ],
+    [
+     484,
+     3,
+     "min:equity"
+    ],
+    [
+     484,
+     4,
+     "min:equity"
+    ],
+    [
+     484,
+     7,
+     "min:equity"
+    ],
+    [
+     485,
+     3,
+     "min:equity"
+    ],
+    [
+     485,
+     4,
+     "min:equity"
+    ],
+    [
+     485,
+     7,
+     "min:equity"
+    ],
+    [
+     486,
+     3,
+     "min:equity"
+    ],
+    [
+     486,
+     4,
+     "min:equity"
+    ],
+    [
+     486,
+     7,
+     "min:equity"
+    ],
+    [
+     487,
+     3,
+     "min:equity"
+    ],
+    [
+     487,
+     4,
+     "min:equity"
+    ],
+    [
+     487,
+     7,
+     "min:equity"
+    ],
+    [
+     488,
+     3,
+     "min:equity"
+    ],
+    [
+     488,
+     4,
+     "min:equity"
+    ],
+    [
+     488,
+     7,
+     "min:equity"
+    ],
+    [
+     489,
+     3,
+     "min:equity"
+    ],
+    [
+     489,
+     7,
+     "min:equity"
+    ],
+    [
+     498,
+     3,
+     "position_cap:UTIL_A"
+    ],
+    [
+     499,
+     3,
+     "min:equity"
+    ],
+    [
+     499,
+     4,
+     "min:equity"
+    ],
+    [
+     499,
+     7,
+     "min:equity"
+    ],
+    [
+     500,
+     3,
+     "min:equity"
+    ],
+    [
+     500,
+     4,
+     "min:equity"
+    ]
+   ]
+  },
+  {
+   "sharpe_median": 0.14059528230507984,
+   "bench_sharpe_median": 0.10297241314573449,
+   "sharpe_gap_median": 0.03554482244039654,
+   "ann_return_median": 0.0407322235008829,
+   "bench_ann_return_median": 0.03382444676789831,
+   "ann_vol_median": 0.14914074481976408,
+   "max_drawdown_median": 0.20435618385448795,
+   "bench_max_drawdown_median": 0.23757904039769928,
+   "turnover_median": 0.32991338833771616,
+   "turnover_max": 0.5498383169202852,
+   "cost_bps_median": 2.901162164563163,
+   "vol_within_cap_frac": 0.9,
+   "tracking_error_median": 0.027104884290634273,
+   "cvar95_daily_median": 0.022027535088389068,
+   "buyhold_sharpe_median": 0.07102047543435512,
+   "one_over_n_sharpe_median": -0.12668096554731226,
+   "withdrawal_shortfalls": 0,
+   "proposals": 1880,
+   "approved_first": 1077,
+   "repaired": 709,
+   "remediated": 457,
+   "no_trade": 94,
+   "pm_fail": 0,
+   "triggers": 1880,
+   "open_unresolved": 154.0,
+   "resubmitted": 209,
+   "gate_checks": 12367,
+   "gate_rejections": 7702,
+   "runtime_s": 480.2079918999807,
+   "exec_orders": 21742,
+   "exec_partial": 144,
+   "exec_unfilled": 65,
+   "exec_cancelled": 1496,
+   "exec_limit_capped": 0,
+   "exec_venue_fail": 209,
+   "realized_st_bp_median": 81.77736274702906,
+   "realized_lt_bp_median": -4.548359341567163,
+   "est_tax_bp_median": 30.736762221507895,
+   "wash_sales": 1426,
+   "disallowed_bp_median": 49.57291156287178,
+   "active_breaches": 0,
+   "unsuitable_trades": 0,
+   "passive_open_nonexempt": 0,
+   "passive_open_exempt": 0,
+   "unresolved_after_window": 254,
+   "eod_awaiting_nonexempt": 426,
+   "eod_awaiting_exempt": 0,
+   "nonexempt_episode_max_days": 91,
+   "exempt_episodes": 0,
+   "exempt_episode_max_days": 0,
+   "exempt_reasons": {},
+   "risk_budget_active": 0,
+   "prefix_nudge_exempt": 4,
+   "prefix_nudge_max_increase": 4.911736494195296e-07,
+   "risk_budget_exceed_days": 413,
+   "overdrafts": 0,
+   "approval_discrepancies": 0,
+   "fill_structure_violations": 0,
+   "cost_cap_violations": 0,
+   "reconciliation_max_abs_diff": 9.313225746154785e-10,
+   "dividend_reconciliation_max_abs_diff": 0.0,
+   "lot_reconciliation_max_abs_diff": 5.820766091346741e-11,
+   "n_fills": 21677,
+   "n_batches": 2443,
+   "account_days": 25200,
+   "config": {
+    "seed": 303,
+    "n_accounts": 50,
+    "days": 504,
+    "scenario": "gap",
+    "pm": "aware",
+    "gate": true,
+    "signal": "zero",
+    "drift": 0.04,
+    "calendar": 63,
+    "tau": 0.05,
+    "buf": 0.005,
+    "anchor": true,
+    "execution": "next_open",
+    "costs": "impact",
+    "fill_fail": 0.01,
+    "prefix_safe": true,
+    "restricted_liquidation": false,
+    "lots": "hifo",
+    "wave": false,
+    "dup_events": false,
+    "prefix_nudge": true,
+    "prefix_order": true,
+    "resubmit": 5,
+    "dq": null
+   },
+   "ledger_hash": "12b7e990534e0a48bc7a7747575985ef2f29cbe9827384219d737fddc005c9c5",
+   "wall_s": 503.1736974999949,
+   "peak_mem_mb": 12.538548469543457,
+   "exempt_episode_list": [],
+   "unresolved_list": [
+    [
+     86,
+     48,
+     "min:bond"
+    ],
+    [
+     87,
+     48,
+     "min:bond"
+    ],
+    [
+     88,
+     48,
+     "min:bond"
+    ],
+    [
+     89,
+     48,
+     "min:bond"
+    ],
+    [
+     90,
+     48,
+     "min:bond"
+    ],
+    [
+     91,
+     48,
+     "min:bond"
+    ],
+    [
+     92,
+     48,
+     "min:bond"
+    ],
+    [
+     93,
+     48,
+     "min:bond"
+    ],
+    [
+     94,
+     46,
+     "min:bond"
+    ],
+    [
+     94,
+     48,
+     "min:bond"
+    ],
+    [
+     95,
+     46,
+     "min:bond"
+    ],
+    [
+     95,
+     48,
+     "min:bond"
+    ],
+    [
+     96,
+     46,
+     "min:bond"
+    ],
+    [
+     96,
+     48,
+     "min:bond"
+    ],
+    [
+     97,
+     48,
+     "min:bond"
+    ],
+    [
+     98,
+     48,
+     "min:bond"
+    ],
+    [
+     99,
+     48,
+     "min:bond"
+    ],
+    [
+     100,
+     46,
+     "min:bond"
+    ],
+    [
+     100,
+     48,
+     "min:bond"
+    ],
+    [
+     101,
+     48,
+     "min:bond"
+    ],
+    [
+     102,
+     48,
+     "min:bond"
+    ],
+    [
+     103,
+     48,
+     "min:bond"
+    ],
+    [
+     104,
+     48,
+     "min:bond"
+    ],
+    [
+     105,
+     48,
+     "min:bond"
+    ],
+    [
+     106,
+     48,
+     "min:bond"
+    ],
+    [
+     107,
+     48,
+     "min:bond"
+    ],
+    [
+     108,
+     48,
+     "min:bond"
+    ],
+    [
+     109,
+     48,
+     "min:bond"
+    ],
+    [
+     110,
+     48,
+     "min:bond"
+    ],
+    [
+     111,
+     48,
+     "min:bond"
+    ],
+    [
+     112,
+     48,
+     "min:bond"
+    ],
+    [
+     113,
+     48,
+     "min:bond"
+    ],
+    [
+     114,
+     48,
+     "min:bond"
+    ],
+    [
+     115,
+     48,
+     "min:bond"
+    ],
+    [
+     116,
+     48,
+     "min:bond"
+    ],
+    [
+     117,
+     48,
+     "min:bond"
+    ],
+    [
+     118,
+     48,
+     "min:bond"
+    ],
+    [
+     119,
+     48,
+     "min:bond"
+    ],
+    [
+     120,
+     48,
+     "min:bond"
+    ],
+    [
+     121,
+     48,
+     "min:bond"
+    ],
+    [
+     122,
+     48,
+     "min:bond"
+    ],
+    [
+     123,
+     48,
+     "min:bond"
+    ],
+    [
+     124,
+     48,
+     "min:bond"
+    ],
+    [
+     126,
+     48,
+     "min:bond"
+    ],
+    [
+     127,
+     48,
+     "min:bond"
+    ],
+    [
+     128,
+     48,
+     "min:bond"
+    ],
+    [
+     129,
+     48,
+     "min:bond"
+    ],
+    [
+     130,
+     48,
+     "min:bond"
+    ],
+    [
+     131,
+     48,
+     "min:bond"
+    ],
+    [
+     132,
+     48,
+     "min:bond"
+    ]
+   ]
+  },
+  {
+   "sharpe_median": -0.43360043367672785,
+   "bench_sharpe_median": -0.391265520049486,
+   "sharpe_gap_median": -0.055589489492595484,
+   "ann_return_median": -0.05329623790670451,
+   "bench_ann_return_median": -0.04848507632526361,
+   "ann_vol_median": 0.16074621923759158,
+   "max_drawdown_median": 0.28323661076301315,
+   "bench_max_drawdown_median": 0.2849398664673905,
+   "turnover_median": 0.22011434585120182,
+   "turnover_max": 0.42161814549267945,
+   "cost_bps_median": 3.0364806022977695,
+   "vol_within_cap_frac": 1.0,
+   "tracking_error_median": 0.00860568315097706,
+   "cvar95_daily_median": 0.02750559806801245,
+   "buyhold_sharpe_median": -0.4518782316648923,
+   "one_over_n_sharpe_median": -0.5603406405100824,
+   "withdrawal_shortfalls": 0,
+   "proposals": 1497,
+   "approved_first": 1314,
+   "repaired": 182,
+   "remediated": 82,
+   "no_trade": 1,
+   "pm_fail": 0,
+   "triggers": 1497,
+   "open_unresolved": 1.0,
+   "resubmitted": 209,
+   "gate_checks": 3133,
+   "gate_rejections": 870,
+   "runtime_s": 325.4318380000186,
+   "exec_orders": 20486,
+   "exec_partial": 134,
+   "exec_unfilled": 76,
+   "exec_cancelled": 1837,
+   "exec_limit_capped": 12,
+   "exec_venue_fail": 198,
+   "realized_st_bp_median": -46.742107150928106,
+   "realized_lt_bp_median": -52.07161613206426,
+   "est_tax_bp_median": 0.0,
+   "wash_sales": 1607,
+   "disallowed_bp_median": 73.1529440871412,
+   "active_breaches": 0,
+   "unsuitable_trades": 0,
+   "passive_open_nonexempt": 0,
+   "passive_open_exempt": 0,
+   "unresolved_after_window": 3,
+   "eod_awaiting_nonexempt": 299,
+   "eod_awaiting_exempt": 0,
+   "nonexempt_episode_max_days": 2,
+   "exempt_episodes": 0,
+   "exempt_episode_max_days": 0,
+   "exempt_reasons": {},
+   "risk_budget_active": 0,
+   "prefix_nudge_exempt": 9,
+   "prefix_nudge_max_increase": 5.0010540305067686e-06,
+   "risk_budget_exceed_days": 35,
+   "overdrafts": 0,
+   "approval_discrepancies": 0,
+   "fill_structure_violations": 0,
+   "cost_cap_violations": 0,
+   "reconciliation_max_abs_diff": 9.313225746154785e-10,
+   "dividend_reconciliation_max_abs_diff": 0.0,
+   "lot_reconciliation_max_abs_diff": 3.2741809263825417e-11,
+   "n_fills": 20410,
+   "n_batches": 1787,
+   "account_days": 25200,
+   "config": {
+    "seed": 303,
+    "n_accounts": 50,
+    "days": 504,
+    "scenario": "illiquid",
+    "pm": "aware",
+    "gate": true,
+    "signal": "zero",
+    "drift": 0.04,
+    "calendar": 63,
+    "tau": 0.05,
+    "buf": 0.005,
+    "anchor": true,
+    "execution": "next_open",
+    "costs": "impact",
+    "fill_fail": 0.01,
+    "prefix_safe": true,
+    "restricted_liquidation": false,
+    "lots": "hifo",
+    "wave": false,
+    "dup_events": false,
+    "prefix_nudge": true,
+    "prefix_order": true,
+    "resubmit": 5,
+    "dq": null
+   },
+   "ledger_hash": "965abc43f3d480f88a07bb531238864e751f5e94460f4ccb381d0010adb5eed2",
+   "wall_s": 347.6737864999741,
+   "peak_mem_mb": 11.473895072937012,
+   "exempt_episode_list": [],
+   "unresolved_list": [
+    [
+     233,
+     0,
+     "position_cap:PRIV_CR"
+    ],
+    [
+     233,
+     0,
+     "max:equity"
+    ],
+    [
+     233,
+     0,
+     "cash_min"
+    ]
+   ]
+  },
+  {
+   "sharpe_median": -0.3910691985672035,
+   "bench_sharpe_median": -0.3451786161686661,
+   "sharpe_gap_median": -0.05226711192593715,
+   "ann_return_median": -0.03420217648185009,
+   "bench_ann_return_median": -0.029462134899244874,
+   "ann_vol_median": 0.13778230953335402,
+   "max_drawdown_median": 0.2609066763153663,
+   "bench_max_drawdown_median": 0.26336177717277687,
+   "turnover_median": 0.2108185866216434,
+   "turnover_max": 0.40342444659825666,
+   "cost_bps_median": 2.44992934427648,
+   "vol_within_cap_frac": 1.0,
+   "tracking_error_median": 0.006896594872723151,
+   "cvar95_daily_median": 0.02231550233764781,
+   "buyhold_sharpe_median": -0.37199922349631065,
+   "one_over_n_sharpe_median": -0.4809650951886158,
+   "withdrawal_shortfalls": 0,
+   "proposals": 1460,
+   "approved_first": 1296,
+   "repaired": 164,
+   "remediated": 75,
+   "no_trade": 0,
+   "pm_fail": 0,
+   "triggers": 1460,
+   "open_unresolved": 0.0,
+   "resubmitted": 199,
+   "gate_checks": 2877,
+   "gate_rejections": 716,
+   "runtime_s": 321.0287768999988,
+   "exec_orders": 20575,
+   "exec_partial": 143,
+   "exec_unfilled": 56,
+   "exec_cancelled": 1476,
+   "exec_limit_capped": 0,
+   "exec_venue_fail": 199,
+   "realized_st_bp_median": 13.437610955725557,
+   "realized_lt_bp_median": -28.970871551037206,
+   "est_tax_bp_median": 4.971916053618456,
+   "wash_sales": 1582,
+   "disallowed_bp_median": 72.08576240330326,
+   "active_breaches": 0,
+   "unsuitable_trades": 0,
+   "passive_open_nonexempt": 0,
+   "passive_open_exempt": 0,
+   "unresolved_after_window": 0,
+   "eod_awaiting_nonexempt": 289,
+   "eod_awaiting_exempt": 0,
+   "nonexempt_episode_max_days": 2,
+   "exempt_episodes": 0,
+   "exempt_episode_max_days": 0,
+   "exempt_reasons": {},
+   "risk_budget_active": 0,
+   "prefix_nudge_exempt": 5,
+   "prefix_nudge_max_increase": 6.655897400315025e-07,
+   "risk_budget_exceed_days": 19,
+   "overdrafts": 0,
+   "approval_discrepancies": 0,
+   "fill_structure_violations": 0,
+   "cost_cap_violations": 0,
+   "reconciliation_max_abs_diff": 9.313225746154785e-10,
+   "dividend_reconciliation_max_abs_diff": 0.0,
+   "lot_reconciliation_max_abs_diff": 1.8189894035458565e-11,
+   "n_fills": 20519,
+   "n_batches": 1734,
+   "account_days": 25200,
+   "config": {
+    "seed": 303,
+    "n_accounts": 50,
+    "days": 504,
+    "scenario": "ca",
+    "pm": "aware",
+    "gate": true,
+    "signal": "zero",
+    "drift": 0.04,
+    "calendar": 63,
+    "tau": 0.05,
+    "buf": 0.005,
+    "anchor": true,
+    "execution": "next_open",
+    "costs": "impact",
+    "fill_fail": 0.01,
+    "prefix_safe": true,
+    "restricted_liquidation": false,
+    "lots": "hifo",
+    "wave": false,
+    "dup_events": false,
+    "prefix_nudge": true,
+    "prefix_order": true,
+    "resubmit": 5,
+    "dq": null
+   },
+   "ledger_hash": "319b1ff3a87330299eecf194b32deb8fa85282a229295974d5037f3f2d048689",
+   "wall_s": 344.6153745999909,
+   "peak_mem_mb": 12.012258529663086,
+   "exempt_episode_list": [],
+   "unresolved_list": []
+  },
+  {
+   "sharpe_median": -0.09128991577184789,
+   "bench_sharpe_median": -0.07412902375792498,
+   "sharpe_gap_median": -0.03495756040980532,
+   "ann_return_median": 0.0021726731936270727,
+   "bench_ann_return_median": -0.00467554907148382,
+   "ann_vol_median": 0.16124691583614736,
+   "max_drawdown_median": 0.2507052085160186,
+   "bench_max_drawdown_median": 0.31276428763721664,
+   "turnover_median": 0.5583506034194952,
+   "turnover_max": 0.771272240179862,
+   "cost_bps_median": 4.446325973256874,
+   "vol_within_cap_frac": 0.9,
+   "tracking_error_median": 0.03988933648793319,
+   "cvar95_daily_median": 0.025223474128617536,
+   "buyhold_sharpe_median": -0.13450750976604323,
+   "one_over_n_sharpe_median": -0.32058659115308175,
+   "withdrawal_shortfalls": 0,
+   "proposals": 2207,
+   "approved_first": 1266,
+   "repaired": 812,
+   "remediated": 380,
+   "no_trade": 129,
+   "pm_fail": 0,
+   "triggers": 2207,
+   "open_unresolved": 110.0,
+   "resubmitted": 1478,
+   "gate_checks": 14772,
+   "gate_rejections": 8365,
+   "runtime_s": 658.3407650000008,
+   "exec_orders": 29568,
+   "exec_partial": 1098,
+   "exec_unfilled": 380,
+   "exec_cancelled": 10876,
+   "exec_limit_capped": 1,
+   "exec_venue_fail": 1477,
+   "realized_st_bp_median": -221.39725436159063,
+   "realized_lt_bp_median": -287.6195480023922,
+   "est_tax_bp_median": 0.0,
+   "wash_sales": 2891,
+   "disallowed_bp_median": 201.6863944640266,
+   "active_breaches": 0,
+   "unsuitable_trades": 0,
+   "passive_open_nonexempt": 0,
+   "passive_open_exempt": 0,
+   "unresolved_after_window": 110,
+   "eod_awaiting_nonexempt": 547,
+   "eod_awaiting_exempt": 0,
+   "nonexempt_episode_max_days": 53,
+   "exempt_episodes": 0,
+   "exempt_episode_max_days": 0,
+   "exempt_reasons": {},
+   "risk_budget_active": 0,
+   "prefix_nudge_exempt": 29,
+   "prefix_nudge_max_increase": 4.740410180431587e-05,
+   "risk_budget_exceed_days": 425,
+   "overdrafts": 0,
+   "approval_discrepancies": 0,
+   "fill_structure_violations": 0,
+   "cost_cap_violations": 0,
+   "reconciliation_max_abs_diff": 9.313225746154785e-10,
+   "dividend_reconciliation_max_abs_diff": 0.0,
+   "lot_reconciliation_max_abs_diff": 3.7834979593753815e-10,
+   "n_fills": 29188,
+   "n_batches": 3911,
+   "account_days": 25200,
+   "config": {
+    "seed": 303,
+    "n_accounts": 50,
+    "days": 504,
+    "scenario": "compound",
+    "pm": "aware",
+    "gate": true,
+    "signal": "zero",
+    "drift": 0.04,
+    "calendar": 63,
+    "tau": 0.05,
+    "buf": 0.005,
+    "anchor": true,
+    "execution": "next_open",
+    "costs": "impact",
+    "fill_fail": 0.05,
+    "prefix_safe": true,
+    "restricted_liquidation": false,
+    "lots": "hifo",
+    "wave": true,
+    "dup_events": false,
+    "prefix_nudge": true,
+    "prefix_order": true,
+    "resubmit": 5,
+    "dq": null
+   },
+   "ledger_hash": "423764fa32e9ad656605512f6b05a7232a418428608749dbe39689fd76613128",
+   "wall_s": 682.8102343999781,
+   "peak_mem_mb": 16.659038543701172,
+   "exempt_episode_list": [],
+   "unresolved_list": [
+    [
+     76,
+     16,
+     "min:bond"
+    ],
+    [
+     149,
+     48,
+     "min:bond"
+    ],
+    [
+     150,
+     48,
+     "min:bond"
+    ],
+    [
+     151,
+     48,
+     "min:bond"
+    ],
+    [
+     152,
+     48,
+     "min:bond"
+    ],
+    [
+     153,
+     48,
+     "min:bond"
+    ],
+    [
+     154,
+     48,
+     "min:bond"
+    ],
+    [
+     155,
+     48,
+     "min:bond"
+    ],
+    [
+     157,
+     48,
+     "min:bond"
+    ],
+    [
+     159,
+     48,
+     "min:bond"
+    ],
+    [
+     160,
+     48,
+     "min:bond"
+    ],
+    [
+     161,
+     48,
+     "min:bond"
+    ],
+    [
+     162,
+     48,
+     "min:bond"
+    ],
+    [
+     163,
+     48,
+     "min:bond"
+    ],
+    [
+     164,
+     48,
+     "min:bond"
+    ],
+    [
+     165,
+     48,
+     "min:bond"
+    ],
+    [
+     166,
+     48,
+     "min:bond"
+    ],
+    [
+     167,
+     48,
+     "min:bond"
+    ],
+    [
+     168,
+     48,
+     "min:bond"
+    ],
+    [
+     169,
+     48,
+     "min:bond"
+    ],
+    [
+     170,
+     48,
+     "min:bond"
+    ],
+    [
+     171,
+     48,
+     "min:bond"
+    ],
+    [
+     172,
+     48,
+     "min:bond"
+    ],
+    [
+     173,
+     48,
+     "min:bond"
+    ],
+    [
+     174,
+     48,
+     "min:bond"
+    ],
+    [
+     175,
+     48,
+     "min:bond"
+    ],
+    [
+     176,
+     48,
+     "min:bond"
+    ],
+    [
+     177,
+     48,
+     "min:bond"
+    ],
+    [
+     178,
+     48,
+     "min:bond"
+    ],
+    [
+     179,
+     48,
+     "min:bond"
+    ],
+    [
+     180,
+     48,
+     "min:bond"
+    ],
+    [
+     181,
+     48,
+     "min:bond"
+    ],
+    [
+     182,
+     48,
+     "min:bond"
+    ],
+    [
+     183,
+     48,
+     "min:bond"
+    ],
+    [
+     184,
+     48,
+     "min:bond"
+    ],
+    [
+     185,
+     48,
+     "min:bond"
+    ],
+    [
+     186,
+     48,
+     "min:bond"
+    ],
+    [
+     187,
+     48,
+     "min:bond"
+    ],
+    [
+     188,
+     48,
+     "min:bond"
+    ],
+    [
+     189,
+     48,
+     "min:bond"
+    ],
+    [
+     190,
+     48,
+     "min:bond"
+    ],
+    [
+     191,
+     48,
+     "min:bond"
+    ],
+    [
+     192,
+     48,
+     "min:bond"
+    ],
+    [
+     193,
+     48,
+     "min:bond"
+    ],
+    [
+     194,
+     48,
+     "min:bond"
+    ],
+    [
+     195,
+     48,
+     "min:bond"
+    ],
+    [
+     196,
+     48,
+     "min:bond"
+    ],
+    [
+     197,
+     48,
+     "min:bond"
+    ],
+    [
+     198,
+     48,
+     "min:bond"
+    ],
+    [
+     199,
+     48,
+     "min:bond"
+    ]
+   ]
+  },
+  {
+   "sharpe_median": 0.5427164142626181,
+   "bench_sharpe_median": 0.5462486156028558,
+   "sharpe_gap_median": -0.00550147522243119,
+   "ann_return_median": 0.08006284839441602,
+   "bench_ann_return_median": 0.08073981509386263,
+   "ann_vol_median": 0.09837972942010567,
+   "max_drawdown_median": 0.0921827981011939,
+   "bench_max_drawdown_median": 0.09538652683890042,
+   "turnover_median": 0.46383564544545286,
+   "turnover_max": 0.6522641285595114,
+   "cost_bps_median": 3.344949301081735,
+   "vol_within_cap_frac": 1.0,
+   "tracking_error_median": 0.0060212827386152724,
+   "cvar95_daily_median": 0.013371023044204882,
+   "buyhold_sharpe_median": 0.4612865786925451,
+   "one_over_n_sharpe_median": 0.5161494030504947,
+   "withdrawal_shortfalls": 0,
+   "proposals": 1668,
+   "approved_first": 1295,
+   "repaired": 373,
+   "remediated": 94,
+   "no_trade": 0,
+   "pm_fail": 0,
+   "triggers": 1668,
+   "open_unresolved": 0.0,
+   "resubmitted": 239,
+   "gate_checks": 5155,
+   "gate_rejections": 1943,
+   "runtime_s": 430.044067299983,
+   "exec_orders": 23726,
+   "exec_partial": 163,
+   "exec_unfilled": 76,
+   "exec_cancelled": 2076,
+   "exec_limit_capped": 0,
+   "exec_venue_fail": 239,
+   "realized_st_bp_median": 76.57236048652015,
+   "realized_lt_bp_median": 108.44125388588762,
+   "est_tax_bp_median": 48.70050486486788,
+   "wash_sales": 898,
+   "disallowed_bp_median": 12.43188042562899,
+   "active_breaches": 0,
+   "unsuitable_trades": 0,
+   "passive_open_nonexempt": 0,
+   "passive_open_exempt": 0,
+   "unresolved_after_window": 0,
+   "eod_awaiting_nonexempt": 281,
+   "eod_awaiting_exempt": 0,
+   "nonexempt_episode_max_days": 2,
+   "exempt_episodes": 0,
+   "exempt_episode_max_days": 0,
+   "exempt_reasons": {},
+   "risk_budget_active": 0,
+   "prefix_nudge_exempt": 9,
+   "prefix_nudge_max_increase": 1.3812178519034823e-05,
+   "risk_budget_exceed_days": 46,
+   "overdrafts": 0,
+   "approval_discrepancies": 0,
+   "fill_structure_violations": 0,
+   "cost_cap_violations": 0,
+   "reconciliation_max_abs_diff": 4.656612873077393e-10,
+   "dividend_reconciliation_max_abs_diff": 0.0,
+   "lot_reconciliation_max_abs_diff": 4.3655745685100555e-11,
+   "n_fills": 23650,
+   "n_batches": 2001,
+   "account_days": 25200,
+   "config": {
+    "seed": 304,
+    "n_accounts": 50,
+    "days": 504,
+    "scenario": "base",
+    "pm": "aware",
+    "gate": true,
+    "signal": "zero",
+    "drift": 0.04,
+    "calendar": 63,
+    "tau": 0.05,
+    "buf": 0.005,
+    "anchor": true,
+    "execution": "next_open",
+    "costs": "impact",
+    "fill_fail": 0.01,
+    "prefix_safe": true,
+    "restricted_liquidation": false,
+    "lots": "hifo",
+    "wave": true,
+    "dup_events": false,
+    "prefix_nudge": true,
+    "prefix_order": true,
+    "resubmit": 5,
+    "dq": null
+   },
+   "ledger_hash": "bad28128a90dd271430e10aefb5a491bdabe2d4d47e7fa9eeadf8457c9cc7fa9",
+   "wall_s": 452.6378958999994,
+   "peak_mem_mb": 12.086846351623535,
+   "exempt_episode_list": [],
+   "unresolved_list": []
+  },
+  {
+   "sharpe_median": -1.1106923504640975,
+   "bench_sharpe_median": -1.131487255125609,
+   "sharpe_gap_median": -0.027854909994974975,
+   "ann_return_median": -0.15753476356146362,
+   "bench_ann_return_median": -0.2116723246923825,
+   "ann_vol_median": 0.16883233006598125,
+   "max_drawdown_median": 0.3147326496143232,
+   "bench_max_drawdown_median": 0.39647872872823,
+   "turnover_median": 0.4188793186117892,
+   "turnover_max": 0.6017541852519516,
+   "cost_bps_median": 3.8181458827265495,
+   "vol_within_cap_frac": 0.38,
+   "tracking_error_median": 0.048739786967928245,
+   "cvar95_daily_median": 0.025670859607932795,
+   "buyhold_sharpe_median": -1.1321625889386115,
+   "one_over_n_sharpe_median": -1.1630211506920403,
+   "withdrawal_shortfalls": 0,
+   "proposals": 2769,
+   "approved_first": 1477,
+   "repaired": 1289,
+   "remediated": 826,
+   "no_trade": 3,
+   "pm_fail": 0,
+   "triggers": 2769,
+   "open_unresolved": 4.0,
+   "resubmitted": 365,
+   "gate_checks": 17347,
+   "gate_rejections": 9506,
+   "runtime_s": 799.7299439999915,
+   "exec_orders": 35476,
+   "exec_partial": 256,
+   "exec_unfilled": 109,
+   "exec_cancelled": 2760,
+   "exec_limit_capped": 0,
+   "exec_venue_fail": 365,
+   "realized_st_bp_median": -368.60574734556036,
+   "realized_lt_bp_median": -25.11879135973582,
+   "est_tax_bp_median": 0.0,
+   "wash_sales": 3254,
+   "disallowed_bp_median": 410.1303872254262,
+   "active_breaches": 0,
+   "unsuitable_trades": 0,
+   "passive_open_nonexempt": 0,
+   "passive_open_exempt": 0,
+   "unresolved_after_window": 16,
+   "eod_awaiting_nonexempt": 1326,
+   "eod_awaiting_exempt": 2,
+   "nonexempt_episode_max_days": 5,
+   "exempt_episodes": 1,
+   "exempt_episode_max_days": 2,
+   "exempt_reasons": {
+    "halted": 1
+   },
+   "risk_budget_active": 0,
+   "prefix_nudge_exempt": 1,
+   "prefix_nudge_max_increase": 2.451447635443138e-07,
+   "risk_budget_exceed_days": 441,
+   "overdrafts": 0,
+   "approval_discrepancies": 0,
+   "fill_structure_violations": 0,
+   "cost_cap_violations": 0,
+   "reconciliation_max_abs_diff": 2.3283064365386963e-10,
+   "dividend_reconciliation_max_abs_diff": 0.0,
+   "lot_reconciliation_max_abs_diff": 2.764863893389702e-10,
+   "n_fills": 35367,
+   "n_batches": 3955,
+   "account_days": 25200,
+   "config": {
+    "seed": 304,
+    "n_accounts": 50,
+    "days": 504,
+    "scenario": "bear",
+    "pm": "aware",
+    "gate": true,
+    "signal": "zero",
+    "drift": 0.04,
+    "calendar": 63,
+    "tau": 0.05,
+    "buf": 0.005,
+    "anchor": true,
+    "execution": "next_open",
+    "costs": "impact",
+    "fill_fail": 0.01,
+    "prefix_safe": true,
+    "restricted_liquidation": false,
+    "lots": "hifo",
+    "wave": false,
+    "dup_events": false,
+    "prefix_nudge": true,
+    "prefix_order": true,
+    "resubmit": 5,
+    "dq": null
+   },
+   "ledger_hash": "c1e3d91847d3fc1724e713c4811964f991ce451e924d38673c064bc343f24eb8",
+   "wall_s": 815.6586728999973,
+   "peak_mem_mb": 17.67495632171631,
+   "exempt_episode_list": [
+    [
+     48,
+     "position_cap:CRSH_A",
+     305,
+     306,
+     "halted"
+    ]
+   ],
+   "unresolved_list": [
+    [
+     234,
+     12,
+     "position_cap:TECH_C"
+    ],
+    [
+     234,
+     12,
+     "position_cap:PRIV_CR"
+    ],
+    [
+     234,
+     12,
+     "position_cap:LEV3X"
+    ],
+    [
+     234,
+     12,
+     "min:bond"
+    ],
+    [
+     235,
+     12,
+     "position_cap:TECH_C"
+    ],
+    [
+     235,
+     12,
+     "position_cap:PRIV_CR"
+    ],
+    [
+     235,
+     12,
+     "position_cap:LEV3X"
+    ],
+    [
+     235,
+     12,
+     "min:bond"
+    ],
+    [
+     236,
+     12,
+     "position_cap:TECH_C"
+    ],
+    [
+     236,
+     12,
+     "position_cap:PRIV_CR"
+    ],
+    [
+     236,
+     12,
+     "position_cap:LEV3X"
+    ],
+    [
+     236,
+     12,
+     "min:bond"
+    ],
+    [
+     237,
+     12,
+     "position_cap:TECH_C"
+    ],
+    [
+     237,
+     12,
+     "position_cap:PRIV_CR"
+    ],
+    [
+     237,
+     12,
+     "position_cap:LEV3X"
+    ],
+    [
+     237,
+     12,
+     "min:bond"
+    ]
+   ]
+  },
+  {
+   "sharpe_median": 0.045675729645768326,
+   "bench_sharpe_median": 0.10657459056749449,
+   "sharpe_gap_median": -0.01040258681725155,
+   "ann_return_median": 0.027481551149618588,
+   "bench_ann_return_median": 0.035913972399644334,
+   "ann_vol_median": 0.12538290405899682,
+   "max_drawdown_median": 0.13768002479728492,
+   "bench_max_drawdown_median": 0.1463175615971708,
+   "turnover_median": 0.2969996478939978,
+   "turnover_max": 0.6621451726180826,
+   "cost_bps_median": 2.7981056928383428,
+   "vol_within_cap_frac": 1.0,
+   "tracking_error_median": 0.01732559037174919,
+   "cvar95_daily_median": 0.018683013065799167,
+   "buyhold_sharpe_median": 0.02810417238055675,
+   "one_over_n_sharpe_median": 0.1981797965309254,
+   "withdrawal_shortfalls": 0,
+   "proposals": 2405,
+   "approved_first": 1222,
+   "repaired": 707,
+   "remediated": 325,
+   "no_trade": 476,
+   "pm_fail": 0,
+   "triggers": 2405,
+   "open_unresolved": 311.0,
+   "resubmitted": 232,
+   "gate_checks": 18339,
+   "gate_rejections": 13424,
+   "runtime_s": 1025.6844192999997,
+   "exec_orders": 22179,
+   "exec_partial": 165,
+   "exec_unfilled": 67,
+   "exec_cancelled": 1832,
+   "exec_limit_capped": 0,
+   "exec_venue_fail": 232,
+   "realized_st_bp_median": 95.85180505609341,
+   "realized_lt_bp_median": 10.542905088625504,
+   "est_tax_bp_median": 35.526212567576515,
+   "wash_sales": 930,
+   "disallowed_bp_median": 32.807842430930414,
+   "active_breaches": 0,
+   "unsuitable_trades": 0,
+   "passive_open_nonexempt": 0,
+   "passive_open_exempt": 0,
+   "unresolved_after_window": 342,
+   "eod_awaiting_nonexempt": 572,
+   "eod_awaiting_exempt": 0,
+   "nonexempt_episode_max_days": 83,
+   "exempt_episodes": 0,
+   "exempt_episode_max_days": 0,
+   "exempt_reasons": {},
+   "risk_budget_active": 0,
+   "prefix_nudge_exempt": 3,
+   "prefix_nudge_max_increase": 5.221311830672093e-07,
+   "risk_budget_exceed_days": 992,
+   "overdrafts": 0,
+   "approval_discrepancies": 0,
+   "fill_structure_violations": 0,
+   "cost_cap_violations": 0,
+   "reconciliation_max_abs_diff": 4.656612873077393e-10,
+   "dividend_reconciliation_max_abs_diff": 0.0,
+   "lot_reconciliation_max_abs_diff": 3.2741809263825417e-11,
+   "n_fills": 22112,
+   "n_batches": 2473,
+   "account_days": 25200,
+   "config": {
+    "seed": 304,
+    "n_accounts": 50,
+    "days": 504,
+    "scenario": "gap",
+    "pm": "aware",
+    "gate": true,
+    "signal": "zero",
+    "drift": 0.04,
+    "calendar": 63,
+    "tau": 0.05,
+    "buf": 0.005,
+    "anchor": true,
+    "execution": "next_open",
+    "costs": "impact",
+    "fill_fail": 0.01,
+    "prefix_safe": true,
+    "restricted_liquidation": false,
+    "lots": "hifo",
+    "wave": false,
+    "dup_events": false,
+    "prefix_nudge": true,
+    "prefix_order": true,
+    "resubmit": 5,
+    "dq": null
+   },
+   "ledger_hash": "0d6e6bec3a847aa4eb5a8ce9d56ef263486b69135ca467eecc9878fc86448ac7",
+   "wall_s": 1032.8504393999756,
+   "peak_mem_mb": 12.738283157348633,
+   "exempt_episode_list": [],
+   "unresolved_list": [
+    [
+     248,
+     5,
+     "min:bond"
+    ],
+    [
+     248,
+     35,
+     "min:bond"
+    ],
+    [
+     250,
+     5,
+     "min:bond"
+    ],
+    [
+     250,
+     35,
+     "min:bond"
+    ],
+    [
+     256,
+     24,
+     "min:bond"
+    ],
+    [
+     257,
+     24,
+     "min:bond"
+    ],
+    [
+     367,
+     7,
+     "min:bond"
+    ],
+    [
+     368,
+     7,
+     "min:bond"
+    ],
+    [
+     369,
+     7,
+     "min:bond"
+    ],
+    [
+     370,
+     7,
+     "min:bond"
+    ],
+    [
+     371,
+     7,
+     "min:bond"
+    ],
+    [
+     373,
+     7,
+     "min:bond"
+    ],
+    [
+     376,
+     7,
+     "min:bond"
+    ],
+    [
+     382,
+     7,
+     "min:bond"
+    ],
+    [
+     386,
+     7,
+     "min:bond"
+    ],
+    [
+     389,
+     7,
+     "min:bond"
+    ],
+    [
+     390,
+     24,
+     "position_cap:PRIV_CR"
+    ],
+    [
+     391,
+     24,
+     "position_cap:PRIV_CR"
+    ],
+    [
+     392,
+     24,
+     "position_cap:PRIV_CR"
+    ],
+    [
+     393,
+     24,
+     "position_cap:PRIV_CR"
+    ],
+    [
+     394,
+     24,
+     "position_cap:PRIV_CR"
+    ],
+    [
+     395,
+     7,
+     "min:bond"
+    ],
+    [
+     395,
+     24,
+     "position_cap:PRIV_CR"
+    ],
+    [
+     395,
+     36,
+     "min:bond"
+    ],
+    [
+     396,
+     24,
+     "position_cap:PRIV_CR"
+    ],
+    [
+     397,
+     24,
+     "position_cap:PRIV_CR"
+    ],
+    [
+     398,
+     24,
+     "position_cap:PRIV_CR"
+    ],
+    [
+     399,
+     24,
+     "position_cap:PRIV_CR"
+    ],
+    [
+     400,
+     24,
+     "position_cap:PRIV_CR"
+    ],
+    [
+     400,
+     36,
+     "min:bond"
+    ],
+    [
+     401,
+     24,
+     "position_cap:PRIV_CR"
+    ],
+    [
+     402,
+     24,
+     "position_cap:PRIV_CR"
+    ],
+    [
+     402,
+     36,
+     "min:bond"
+    ],
+    [
+     403,
+     24,
+     "position_cap:PRIV_CR"
+    ],
+    [
+     404,
+     5,
+     "min:bond"
+    ],
+    [
+     404,
+     24,
+     "position_cap:PRIV_CR"
+    ],
+    [
+     404,
+     36,
+     "min:bond"
+    ],
+    [
+     405,
+     24,
+     "position_cap:PRIV_CR"
+    ],
+    [
+     406,
+     24,
+     "position_cap:PRIV_CR"
+    ],
+    [
+     407,
+     24,
+     "position_cap:PRIV_CR"
+    ],
+    [
+     407,
+     36,
+     "min:bond"
+    ],
+    [
+     408,
+     24,
+     "position_cap:PRIV_CR"
+    ],
+    [
+     409,
+     5,
+     "min:bond"
+    ],
+    [
+     409,
+     24,
+     "position_cap:PRIV_CR"
+    ],
+    [
+     409,
+     36,
+     "min:bond"
+    ],
+    [
+     410,
+     24,
+     "position_cap:PRIV_CR"
+    ],
+    [
+     410,
+     36,
+     "min:bond"
+    ],
+    [
+     411,
+     24,
+     "position_cap:PRIV_CR"
+    ],
+    [
+     411,
+     36,
+     "min:bond"
+    ],
+    [
+     412,
+     5,
+     "min:bond"
+    ]
+   ]
+  },
+  {
+   "sharpe_median": 0.5587166967269355,
+   "bench_sharpe_median": 0.5462486156028558,
+   "sharpe_gap_median": -4.9269302399679304e-05,
+   "ann_return_median": 0.08058857848795864,
+   "bench_ann_return_median": 0.08073981509386263,
+   "ann_vol_median": 0.09869213626296139,
+   "max_drawdown_median": 0.0927265616474135,
+   "bench_max_drawdown_median": 0.09538652683890042,
+   "turnover_median": 0.1937806109550044,
+   "turnover_max": 0.5421502914871513,
+   "cost_bps_median": 2.793230362447361,
+   "vol_within_cap_frac": 1.0,
+   "tracking_error_median": 0.00563957823167242,
+   "cvar95_daily_median": 0.01338598427054359,
+   "buyhold_sharpe_median": 0.4612865786925451,
+   "one_over_n_sharpe_median": 0.5161494030504947,
+   "withdrawal_shortfalls": 0,
+   "proposals": 1548,
+   "approved_first": 1145,
+   "repaired": 403,
+   "remediated": 71,
+   "no_trade": 0,
+   "pm_fail": 0,
+   "triggers": 1548,
+   "open_unresolved": 0.0,
+   "resubmitted": 234,
+   "gate_checks": 4608,
+   "gate_rejections": 1793,
+   "runtime_s": 402.45882669999264,
+   "exec_orders": 22764,
+   "exec_partial": 159,
+   "exec_unfilled": 75,
+   "exec_cancelled": 2144,
+   "exec_limit_capped": 0,
+   "exec_venue_fail": 234,
+   "realized_st_bp_median": 21.188523605941114,
+   "realized_lt_bp_median": 25.456046440452248,
+   "est_tax_bp_median": 13.630249117936668,
+   "wash_sales": 740,
+   "disallowed_bp_median": 11.582411523730212,
+   "active_breaches": 0,
+   "unsuitable_trades": 0,
+   "passive_open_nonexempt": 0,
+   "passive_open_exempt": 0,
+   "unresolved_after_window": 0,
+   "eod_awaiting_nonexempt": 279,
+   "eod_awaiting_exempt": 0,
+   "nonexempt_episode_max_days": 3,
+   "exempt_episodes": 0,
+   "exempt_episode_max_days": 0,
+   "exempt_reasons": {},
+   "risk_budget_active": 0,
+   "prefix_nudge_exempt": 2,
+   "prefix_nudge_max_increase": 4.1676420170499995e-07,
+   "risk_budget_exceed_days": 21,
+   "overdrafts": 0,
+   "approval_discrepancies": 0,
+   "fill_structure_violations": 0,
+   "cost_cap_violations": 0,
+   "reconciliation_max_abs_diff": 4.656612873077393e-10,
+   "dividend_reconciliation_max_abs_diff": 0.0,
+   "lot_reconciliation_max_abs_diff": 2.9103830456733704e-11,
+   "n_fills": 22689,
+   "n_batches": 1853,
+   "account_days": 25200,
+   "config": {
+    "seed": 304,
+    "n_accounts": 50,
+    "days": 504,
+    "scenario": "illiquid",
+    "pm": "aware",
+    "gate": true,
+    "signal": "zero",
+    "drift": 0.04,
+    "calendar": 63,
+    "tau": 0.05,
+    "buf": 0.005,
+    "anchor": true,
+    "execution": "next_open",
+    "costs": "impact",
+    "fill_fail": 0.01,
+    "prefix_safe": true,
+    "restricted_liquidation": false,
+    "lots": "hifo",
+    "wave": false,
+    "dup_events": false,
+    "prefix_nudge": true,
+    "prefix_order": true,
+    "resubmit": 5,
+    "dq": null
+   },
+   "ledger_hash": "3bd3d4f096c03d7d88a377c451fdf5aa22d3abbd14ddc87afe67d2a6037a24e3",
+   "wall_s": 424.23236769999494,
+   "peak_mem_mb": 12.041367530822754,
+   "exempt_episode_list": [],
+   "unresolved_list": []
+  },
+  {
+   "sharpe_median": 0.557807059107541,
+   "bench_sharpe_median": 0.5462486156028558,
+   "sharpe_gap_median": 0.007870650029177417,
+   "ann_return_median": 0.08102709960143217,
+   "bench_ann_return_median": 0.08073981509386263,
+   "ann_vol_median": 0.09837066977828068,
+   "max_drawdown_median": 0.09265730120640658,
+   "bench_max_drawdown_median": 0.09538652683890042,
+   "turnover_median": 0.19095886147984636,
+   "turnover_max": 0.4436054350906284,
+   "cost_bps_median": 2.376649480679405,
+   "vol_within_cap_frac": 1.0,
+   "tracking_error_median": 0.005753104027401109,
+   "cvar95_daily_median": 0.01334901257496987,
+   "buyhold_sharpe_median": 0.4612865786925451,
+   "one_over_n_sharpe_median": 0.5161494030504947,
+   "withdrawal_shortfalls": 0,
+   "proposals": 1571,
+   "approved_first": 1231,
+   "repaired": 340,
+   "remediated": 50,
+   "no_trade": 0,
+   "pm_fail": 0,
+   "triggers": 1571,
+   "open_unresolved": 0.0,
+   "resubmitted": 231,
+   "gate_checks": 4704,
+   "gate_rejections": 1804,
+   "runtime_s": 399.7191692000197,
+   "exec_orders": 22161,
+   "exec_partial": 154,
+   "exec_unfilled": 77,
+   "exec_cancelled": 2002,
+   "exec_limit_capped": 0,
+   "exec_venue_fail": 231,
+   "realized_st_bp_median": 17.487146030426537,
+   "realized_lt_bp_median": 11.886774487296105,
+   "est_tax_bp_median": 8.731940234259703,
+   "wash_sales": 1110,
+   "disallowed_bp_median": 12.173475258916138,
+   "active_breaches": 0,
+   "unsuitable_trades": 0,
+   "passive_open_nonexempt": 0,
+   "passive_open_exempt": 0,
+   "unresolved_after_window": 0,
+   "eod_awaiting_nonexempt": 286,
+   "eod_awaiting_exempt": 0,
+   "nonexempt_episode_max_days": 3,
+   "exempt_episodes": 0,
+   "exempt_episode_max_days": 0,
+   "exempt_reasons": {},
+   "risk_budget_active": 0,
+   "prefix_nudge_exempt": 1,
+   "prefix_nudge_max_increase": 4.835678711345714e-07,
+   "risk_budget_exceed_days": 45,
+   "overdrafts": 0,
+   "approval_discrepancies": 0,
+   "fill_structure_violations": 0,
+   "cost_cap_violations": 0,
+   "reconciliation_max_abs_diff": 4.656612873077393e-10,
+   "dividend_reconciliation_max_abs_diff": 0.0,
+   "lot_reconciliation_max_abs_diff": 1.4551915228366852e-11,
+   "n_fills": 22084,
+   "n_batches": 1851,
+   "account_days": 25200,
+   "config": {
+    "seed": 304,
+    "n_accounts": 50,
+    "days": 504,
+    "scenario": "ca",
+    "pm": "aware",
+    "gate": true,
+    "signal": "zero",
+    "drift": 0.04,
+    "calendar": 63,
+    "tau": 0.05,
+    "buf": 0.005,
+    "anchor": true,
+    "execution": "next_open",
+    "costs": "impact",
+    "fill_fail": 0.01,
+    "prefix_safe": true,
+    "restricted_liquidation": false,
+    "lots": "hifo",
+    "wave": false,
+    "dup_events": false,
+    "prefix_nudge": true,
+    "prefix_order": true,
+    "resubmit": 5,
+    "dq": null
+   },
+   "ledger_hash": "6a516a566bc393632074565b9cac2425d74e3b1e8a788601840964c4976985b5",
+   "wall_s": 419.5777493999922,
+   "peak_mem_mb": 12.580316543579102,
+   "exempt_episode_list": [],
+   "unresolved_list": []
+  },
+  {
+   "sharpe_median": -1.1792103973187635,
+   "bench_sharpe_median": -1.2499625907320202,
+   "sharpe_gap_median": 0.0055090720172300545,
+   "ann_return_median": -0.17070961596277406,
+   "bench_ann_return_median": -0.2535811521727576,
+   "ann_vol_median": 0.1708345001335334,
+   "max_drawdown_median": 0.34157358864248966,
+   "bench_max_drawdown_median": 0.459339955053131,
+   "turnover_median": 0.6559891514434046,
+   "turnover_max": 0.8491435979968933,
+   "cost_bps_median": 5.6661395812166395,
+   "vol_within_cap_frac": 0.16,
+   "tracking_error_median": 0.062143064834412315,
+   "cvar95_daily_median": 0.02701305935126771,
+   "buyhold_sharpe_median": -1.2162454845819963,
+   "one_over_n_sharpe_median": -1.2434410085722463,
+   "withdrawal_shortfalls": 0,
+   "proposals": 3416,
+   "approved_first": 1246,
+   "repaired": 2129,
+   "remediated": 1365,
+   "no_trade": 41,
+   "pm_fail": 0,
+   "triggers": 3416,
+   "open_unresolved": 28.0,
+   "resubmitted": 1841,
+   "gate_checks": 31972,
+   "gate_rejections": 18397,
+   "runtime_s": 728.4643961999973,
+   "exec_orders": 37532,
+   "exec_partial": 1349,
+   "exec_unfilled": 494,
+   "exec_cancelled": 12081,
+   "exec_limit_capped": 10,
+   "exec_venue_fail": 1834,
+   "realized_st_bp_median": -396.53383033866163,
+   "realized_lt_bp_median": -421.1343432893828,
+   "est_tax_bp_median": 0.0,
+   "wash_sales": 4519,
+   "disallowed_bp_median": 848.2817142191202,
+   "active_breaches": 0,
+   "unsuitable_trades": 0,
+   "passive_open_nonexempt": 0,
+   "passive_open_exempt": 0,
+   "unresolved_after_window": 28,
+   "eod_awaiting_nonexempt": 1756,
+   "eod_awaiting_exempt": 0,
+   "nonexempt_episode_max_days": 6,
+   "exempt_episodes": 0,
+   "exempt_episode_max_days": 0,
+   "exempt_reasons": {},
+   "risk_budget_active": 0,
+   "prefix_nudge_exempt": 15,
+   "prefix_nudge_max_increase": 1.6518344700788834e-05,
+   "risk_budget_exceed_days": 566,
+   "overdrafts": 0,
+   "approval_discrepancies": 0,
+   "fill_structure_violations": 0,
+   "cost_cap_violations": 0,
+   "reconciliation_max_abs_diff": 4.656612873077393e-10,
+   "dividend_reconciliation_max_abs_diff": 0.0,
+   "lot_reconciliation_max_abs_diff": 3.2014213502407074e-10,
+   "n_fills": 37038,
+   "n_batches": 6546,
+   "account_days": 25200,
+   "config": {
+    "seed": 304,
+    "n_accounts": 50,
+    "days": 504,
+    "scenario": "compound",
+    "pm": "aware",
+    "gate": true,
+    "signal": "zero",
+    "drift": 0.04,
+    "calendar": 63,
+    "tau": 0.05,
+    "buf": 0.005,
+    "anchor": true,
+    "execution": "next_open",
+    "costs": "impact",
+    "fill_fail": 0.05,
+    "prefix_safe": true,
+    "restricted_liquidation": false,
+    "lots": "hifo",
+    "wave": true,
+    "dup_events": false,
+    "prefix_nudge": true,
+    "prefix_order": true,
+    "resubmit": 5,
+    "dq": null
+   },
+   "ledger_hash": "aaf6523031c2241fd1fd58e887dcfe7b87badb0b2a85c37ad3ed36143b6b556f",
+   "wall_s": 738.8183858999982,
+   "peak_mem_mb": 22.289389610290527,
+   "exempt_episode_list": [],
+   "unresolved_list": [
+    [
+     101,
+     17,
+     "min:equity"
+    ],
+    [
+     103,
+     17,
+     "min:equity"
+    ],
+    [
+     105,
+     17,
+     "min:equity"
+    ],
+    [
+     390,
+     24,
+     "position_cap:PRIV_CR"
+    ],
+    [
+     432,
+     12,
+     "min:equity"
+    ],
+    [
+     432,
+     32,
+     "min:equity"
+    ],
+    [
+     433,
+     12,
+     "min:equity"
+    ],
+    [
+     433,
+     32,
+     "min:equity"
+    ],
+    [
+     434,
+     32,
+     "min:equity"
+    ],
+    [
+     435,
+     32,
+     "min:equity"
+    ],
+    [
+     436,
+     32,
+     "min:equity"
+    ],
+    [
+     436,
+     42,
+     "min:equity"
+    ],
+    [
+     437,
+     4,
+     "min:equity"
+    ],
+    [
+     437,
+     5,
+     "min:bond"
+    ],
+    [
+     437,
+     32,
+     "min:equity"
+    ],
+    [
+     437,
+     46,
+     "min:equity"
+    ],
+    [
+     438,
+     4,
+     "min:equity"
+    ],
+    [
+     438,
+     32,
+     "min:equity"
+    ],
+    [
+     438,
+     46,
+     "min:equity"
+    ],
+    [
+     439,
+     32,
+     "min:equity"
+    ],
+    [
+     439,
+     46,
+     "min:equity"
+    ],
+    [
+     440,
+     5,
+     "min:bond"
+    ],
+    [
+     440,
+     32,
+     "min:equity"
+    ],
+    [
+     440,
+     46,
+     "min:equity"
+    ],
+    [
+     441,
+     5,
+     "min:bond"
+    ],
+    [
+     441,
+     32,
+     "min:equity"
+    ],
+    [
+     447,
+     24,
+     "min:bond"
+    ],
+    [
+     447,
+     48,
+     "min:bond"
+    ]
+   ]
+  }
+ ]
+}

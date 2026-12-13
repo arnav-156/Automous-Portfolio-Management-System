@@ -41,3 +41,20 @@ non-exempt breach-days (liveness depends on proposer quality).
 0 active, 0 unsuitable, 0 open non-exempt, 0 vol-exceed days, 0 withdrawal shortfalls; 537 exempt (frozen).
 Sharpe gap mean +0.001 (base) / +0.008 (stress), worst −0.048; max turnover 0.55; vol within cap 100%.
 Gate rejections 0 and remediation 0 in E7 — the aware PM is compliant by construction on these seeds.
+
+## Phase 2 (2026-12-13) — full report: experiments/NEXT_PHASE_EXPERIMENT_REPORT.md
+- **X0:** phase-1 held-out re-run → 20/20 ledger hashes identical. The new auditor reproduces 0 / 0 / 0 / 537 exempt.
+- **X1 (dev):**
+  - Next-open + partial fills without the prefix certificate → **7 active**.
+  - Strict certificate → 24,4xx unresolved, 357-day episodes (F17).
+  - D27 + D28 → 8 unresolved, 3 days.
+- **X1R:** resubmit 5 removes venue-failure sensitivity (ff 5%: 813 → 8).
+- **X2:** D21 restricted liquidation, dev: exempt days 230 → 3.
+- **X3:** HIFO 20.7 vs FIFO 28.2 bp/yr estimated tax. Lot recon 0.
+- **X4 (stress seeds 300–304, SEL):** safety 0/0/0 everywhere. Liveness fails in bear / gap / compound: 1,113 / 1,189 / 951 unresolved (F23/F23b).
+- **X5:** bad data → 27 active even with quarantine (F24). Validator 640/640, 12 FP.
+- **X6:** 250 accounts 682 s, 56 MB. 1,260 days 288 s.
+- **X7 (held-out 100–109 / 200–209, SEL):**
+  - 0 active / 0 unsuitable / 0 auditor violations.
+  - Unresolved 10 (≤3 d) base, 0 stress.
+  - With D21: base unresolved 10 → 261 (F25).

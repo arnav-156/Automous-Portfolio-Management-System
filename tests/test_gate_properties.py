@@ -7,6 +7,7 @@ import numpy as np
 from hypothesis import HealthCheck, assume, given, settings
 from hypothesis import strategies as st
 
+from apms import policy_ref as R
 from apms import universe as U
 from apms.audit import _eligible, _rules, _scope
 from apms.clients import Profile, compile_mandate
@@ -69,11 +70,11 @@ def test_approved_batches_are_safe_for_every_fill(sc, fill_seed):
             px = prices[i] * (1 + s if q > 0 else 1 - s)
             # independent trade-level checks
             assert not halted[i] and not firm[i] and U.TICKERS[i] not in prof.personal_restricted
-            assert q < 0 or not _eligible(prof, U.UNIVERSE[i])
+            assert q < 0 or not _eligible(prof, U.TICKERS[i])
             assert q > 0 or -q <= sh[i]
-            assert abs(q) * px <= U.ADV_FRAC * U.UNIVERSE[i].adv
-            floor_cure = f"min:{U.UNIVERSE[i].asset_class}" in pre        # D9
-            assert not (q > 0 and prof.taxable and 100 - loss_day <= U.WASH_DAYS and not floor_cure)
+            assert abs(q) * px <= R.ADV_PCT / 100 * R.PRODUCTS[U.TICKERS[i]]["adv"]
+            floor_cure = f"min:{R.PRODUCTS[U.TICKERS[i]]['asset_class']}" in pre        # D9
+            assert not (q > 0 and prof.taxable and 100 - loss_day <= R.WASH_TRADING_DAYS and not floor_cure)
             sh[i] += q
             c -= q * px
         post, vpost = _rules(prof, sh, c, prices, COV)
@@ -85,12 +86,12 @@ def test_approved_batches_are_safe_for_every_fill(sc, fill_seed):
             if r in pre and sc and (sc & held_set) and (sc & held_set) <= frozen and not (sc & bought):
                 continue   # frozen-locked (DECISION_LOG D8)
             assert v <= pre.get(r, 0.0) + 1e-7, (mode, r, v, pre.get(r))
-        assert vpost <= max(vpre, U.VOL_CAP[prof.risk]) + 1e-7
+        assert vpost <= max(vpre, R.RISK[prof.risk]["vol_cap"]) + 1e-7
 
 
 @settings(max_examples=300, deadline=None, suppress_health_check=list(HealthCheck))
 @given(profiles)
 def test_mandate_matches_independent_eligibility(prof):
     m = compile_mandate(prof)
-    for k, ins in enumerate(U.UNIVERSE):
-        assert bool(m.allowed[k]) == (not _eligible(prof, ins))
+    for k, t in enumerate(U.TICKERS):
+        assert bool(m.allowed[k]) == (not _eligible(prof, t))

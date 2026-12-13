@@ -1,0 +1,3 @@
+X6_scale: 2 runs in 687s
+  seed=400 base     ex=next_open costs=impact  ff=0.01 pre=True  ord=True  ndg=True  rs=5 liq=False lots=hifo   dq=None | act=0 uns=0 appr=0 struct=0 capv=0 open_nx=0 unres=48 eodNX=1636 exempt=90 epis=2 nxMax=9 volX=33 | gap=-0.030 TE=0.0063 TO=0.23/0.43 cost=2.4bp rej=3750 noTr=2 part=695+375 t=682s mem=56MB
+  seed=401 base     ex=next_open costs=impact  ff=0.01 pre=True  ord=True  ndg=True  rs=5 liq=False lots=hifo   dq=None | act=0 uns=0 appr=0 struct=0 capv=0 open_nx=0 unres=0 eodNX=494 exempt=49 epis=1 nxMax=2 volX=11 | gap=-0.007 TE=0.0042 TO=0.14/0.20 cost=1.1bp rej=465 noTr=1 part=198+153 t=288s mem=24MB
