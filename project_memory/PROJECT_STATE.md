@@ -1,4 +1,4 @@
-# Project State — 2026-12-13 (phase 2 complete, uncommitted; see CURRENT_STATE.md)
+# Project State — 2026-12-13 (phase 2 complete, commit 575e732 pushed; see CURRENT_STATE.md)
 
 **Status:** primary requirements met *in simulation* and independently verified; real-data validation blocked.
 

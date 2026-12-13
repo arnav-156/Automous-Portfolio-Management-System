@@ -23,6 +23,7 @@ It adds:
 - D27 nudge semantics.
 - A tolerance or atomic baskets for the floor-vs-vol swap (F23b).
 - Real-data licence.
-- Commit / no commit: phase-2 work is uncommitted on `main`. Last commit e532755 is pushed.
+
+**Git:** phase 2 committed as 575e732 on `main`, pushed to origin 2026-12-13.
 
 **Tests:** 45 pass (`python -m pytest tests -q`, ~3 min). **Mutation suite:** 18/18 (verification/mutation_results.md).
